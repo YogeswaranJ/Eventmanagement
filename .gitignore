@@ -1,0 +1,25 @@
+# Python & Virtual Environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local caches & environment secrets
+.env
+.cache_mpl/
+.cache_browser/
+
+# Runtime databases, generated full datasets, QR/badge media, screenshots & ZIP archives
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+data/
+qr_codes/
+output/badges/
+output/checkins.csv
+output/noshow_predictions.csv
+screenshots/
+*.zip

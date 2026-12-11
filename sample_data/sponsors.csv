@@ -1,0 +1,101 @@
+sponsor_id,name,tier,industry,event_id,contract_value
+SPN-001,NovaMind AI Gold Partner,Gold,Finance,EVT-001,16745.51
+SPN-002,QuantEdge Labs Gold Partner,Gold,Healthcare,EVT-002,19670.11
+SPN-003,Veritas Data Silver Partner,Silver,Retail,EVT-003,9827.2
+SPN-004,Stratos Tech Silver Partner,Silver,Manufacturing,EVT-004,5042.66
+SPN-005,Helios Systems Platinum Partner,Platinum,Education,EVT-005,35989.77
+SPN-006,PulseHealth Silver Partner,Silver,Media,EVT-006,6456.89
+SPN-007,FinCore Global Silver Partner,Silver,Consulting,EVT-007,8496.62
+SPN-008,RetailPulse Platinum Partner,Platinum,Technology,EVT-008,43951.69
+SPN-009,CyberShield Gold Partner,Gold,Finance,EVT-009,20277.67
+SPN-010,Aether Analytics Gold Partner,Gold,Healthcare,EVT-010,19605.46
+SPN-011,OmniScale Gold Partner,Gold,Retail,EVT-011,13474.81
+SPN-012,Nexus Robotics Silver Partner,Silver,Manufacturing,EVT-012,7360.81
+SPN-013,Vanguard Digital Gold Partner,Gold,Education,EVT-013,21745.99
+SPN-014,Lumina Corp Silver Partner,Silver,Media,EVT-014,5863.42
+SPN-015,Apex Cloud Gold Partner,Gold,Consulting,EVT-015,20522.15
+SPN-016,NovaMind AI Gold Partner,Gold,Technology,EVT-016,15275.6
+SPN-017,QuantEdge Labs Silver Partner,Silver,Finance,EVT-017,9680.45
+SPN-018,Veritas Data Gold Partner,Gold,Healthcare,EVT-018,18370.46
+SPN-019,Stratos Tech Silver Partner,Silver,Retail,EVT-019,6676.13
+SPN-020,Helios Systems Gold Partner,Gold,Manufacturing,EVT-020,21279.76
+SPN-021,PulseHealth Platinum Partner,Platinum,Education,EVT-021,41869.43
+SPN-022,FinCore Global Silver Partner,Silver,Media,EVT-022,9934.61
+SPN-023,RetailPulse Gold Partner,Gold,Consulting,EVT-023,18552.77
+SPN-024,CyberShield Gold Partner,Gold,Technology,EVT-024,15885.31
+SPN-025,Aether Analytics Silver Partner,Silver,Finance,EVT-025,6686.0
+SPN-026,OmniScale Gold Partner,Gold,Healthcare,EVT-026,17704.83
+SPN-027,Nexus Robotics Gold Partner,Gold,Retail,EVT-027,15952.97
+SPN-028,Vanguard Digital Silver Partner,Silver,Manufacturing,EVT-028,8205.54
+SPN-029,Lumina Corp Silver Partner,Silver,Education,EVT-029,8335.81
+SPN-030,Apex Cloud Gold Partner,Gold,Media,EVT-030,19392.33
+SPN-031,NovaMind AI Gold Partner,Gold,Consulting,EVT-031,19230.04
+SPN-032,QuantEdge Labs Platinum Partner,Platinum,Technology,EVT-032,34202.55
+SPN-033,Veritas Data Silver Partner,Silver,Finance,EVT-033,6505.64
+SPN-034,Stratos Tech Silver Partner,Silver,Healthcare,EVT-034,5154.46
+SPN-035,Helios Systems Silver Partner,Silver,Retail,EVT-035,7073.55
+SPN-036,PulseHealth Silver Partner,Silver,Manufacturing,EVT-036,9200.05
+SPN-037,FinCore Global Platinum Partner,Platinum,Education,EVT-037,41505.29
+SPN-038,RetailPulse Silver Partner,Silver,Media,EVT-038,6930.89
+SPN-039,CyberShield Platinum Partner,Platinum,Consulting,EVT-039,43543.1
+SPN-040,Aether Analytics Silver Partner,Silver,Technology,EVT-040,5266.19
+SPN-041,OmniScale Gold Partner,Gold,Finance,EVT-041,18472.36
+SPN-042,Nexus Robotics Platinum Partner,Platinum,Healthcare,EVT-042,35773.6
+SPN-043,Vanguard Digital Gold Partner,Gold,Retail,EVT-043,20116.48
+SPN-044,Lumina Corp Silver Partner,Silver,Manufacturing,EVT-044,7127.92
+SPN-045,Apex Cloud Silver Partner,Silver,Education,EVT-045,8509.25
+SPN-046,NovaMind AI Platinum Partner,Platinum,Media,EVT-046,34550.62
+SPN-047,QuantEdge Labs Platinum Partner,Platinum,Consulting,EVT-047,27399.48
+SPN-048,Veritas Data Silver Partner,Silver,Technology,EVT-048,8407.29
+SPN-049,Stratos Tech Platinum Partner,Platinum,Finance,EVT-049,25531.13
+SPN-050,Helios Systems Gold Partner,Gold,Healthcare,EVT-050,17505.37
+SPN-051,PulseHealth Silver Partner,Silver,Retail,EVT-051,6732.4
+SPN-052,FinCore Global Gold Partner,Gold,Manufacturing,EVT-052,16692.7
+SPN-053,RetailPulse Gold Partner,Gold,Education,EVT-053,19393.52
+SPN-054,CyberShield Gold Partner,Gold,Media,EVT-054,12408.26
+SPN-055,Aether Analytics Silver Partner,Silver,Consulting,EVT-055,6221.22
+SPN-056,OmniScale Silver Partner,Silver,Technology,EVT-056,6191.24
+SPN-057,Nexus Robotics Silver Partner,Silver,Finance,EVT-057,7759.18
+SPN-058,Vanguard Digital Silver Partner,Silver,Healthcare,EVT-058,9720.82
+SPN-059,Lumina Corp Silver Partner,Silver,Retail,EVT-059,5127.96
+SPN-060,Apex Cloud Gold Partner,Gold,Manufacturing,EVT-060,21601.8
+SPN-061,NovaMind AI Silver Partner,Silver,Education,EVT-061,5560.26
+SPN-062,QuantEdge Labs Platinum Partner,Platinum,Media,EVT-062,35995.64
+SPN-063,Veritas Data Silver Partner,Silver,Consulting,EVT-063,8854.97
+SPN-064,Stratos Tech Silver Partner,Silver,Technology,EVT-064,7364.5
+SPN-065,Helios Systems Gold Partner,Gold,Finance,EVT-065,15147.88
+SPN-066,PulseHealth Gold Partner,Gold,Healthcare,EVT-066,18790.06
+SPN-067,FinCore Global Platinum Partner,Platinum,Retail,EVT-067,43360.93
+SPN-068,RetailPulse Silver Partner,Silver,Manufacturing,EVT-068,7673.26
+SPN-069,CyberShield Gold Partner,Gold,Education,EVT-069,19612.32
+SPN-070,Aether Analytics Silver Partner,Silver,Media,EVT-070,5365.18
+SPN-071,OmniScale Gold Partner,Gold,Consulting,EVT-071,19168.15
+SPN-072,Nexus Robotics Platinum Partner,Platinum,Technology,EVT-072,40147.09
+SPN-073,Vanguard Digital Gold Partner,Gold,Finance,EVT-073,12095.2
+SPN-074,Lumina Corp Gold Partner,Gold,Healthcare,EVT-074,14950.36
+SPN-075,Apex Cloud Silver Partner,Silver,Retail,EVT-075,6390.64
+SPN-076,NovaMind AI Silver Partner,Silver,Manufacturing,EVT-076,5670.7
+SPN-077,QuantEdge Labs Gold Partner,Gold,Education,EVT-077,17330.29
+SPN-078,Veritas Data Gold Partner,Gold,Media,EVT-078,12142.75
+SPN-079,Stratos Tech Gold Partner,Gold,Consulting,EVT-079,13523.7
+SPN-080,Helios Systems Silver Partner,Silver,Technology,EVT-080,5726.69
+SPN-081,PulseHealth Gold Partner,Gold,Finance,EVT-081,19259.43
+SPN-082,FinCore Global Silver Partner,Silver,Healthcare,EVT-082,5780.95
+SPN-083,RetailPulse Silver Partner,Silver,Retail,EVT-083,6399.11
+SPN-084,CyberShield Silver Partner,Silver,Manufacturing,EVT-084,5128.72
+SPN-085,Aether Analytics Silver Partner,Silver,Education,EVT-085,5337.52
+SPN-086,OmniScale Gold Partner,Gold,Media,EVT-086,21976.53
+SPN-087,Nexus Robotics Silver Partner,Silver,Consulting,EVT-087,8848.29
+SPN-088,Vanguard Digital Silver Partner,Silver,Technology,EVT-088,8027.73
+SPN-089,Lumina Corp Platinum Partner,Platinum,Finance,EVT-089,33121.81
+SPN-090,Apex Cloud Silver Partner,Silver,Healthcare,EVT-090,5034.86
+SPN-091,NovaMind AI Silver Partner,Silver,Retail,EVT-091,6028.77
+SPN-092,QuantEdge Labs Silver Partner,Silver,Manufacturing,EVT-092,7617.71
+SPN-093,Veritas Data Platinum Partner,Platinum,Education,EVT-093,43153.32
+SPN-094,Stratos Tech Silver Partner,Silver,Media,EVT-094,7753.34
+SPN-095,Helios Systems Silver Partner,Silver,Consulting,EVT-095,8073.23
+SPN-096,PulseHealth Gold Partner,Gold,Technology,EVT-096,18152.32
+SPN-097,FinCore Global Gold Partner,Gold,Finance,EVT-097,17302.82
+SPN-098,RetailPulse Silver Partner,Silver,Healthcare,EVT-098,5531.25
+SPN-099,CyberShield Silver Partner,Silver,Retail,EVT-099,6440.21
+SPN-100,Aether Analytics Silver Partner,Silver,Manufacturing,EVT-100,9122.46

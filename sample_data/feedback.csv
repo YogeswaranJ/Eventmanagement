@@ -1,0 +1,201 @@
+feedback_id,event_id,session_id,attendee_id,rating,comment,submitted_at
+FDB-00001,EVT-001,SES-0002,ATT-01987,4,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-17 00:00:00
+FDB-00002,EVT-001,SES-0003,ATT-09967,4,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-19 00:00:00
+FDB-00003,EVT-001,SES-0004,ATT-09592,1,Session started 10 minutes late due to AV microphone calibration.,2025-01-17 00:00:00
+FDB-00004,EVT-001,,ATT-06445,4,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-17 00:00:00
+FDB-00005,EVT-001,SES-0006,ATT-06472,4,Seamless QR check-in and informative breakout sessions.,2025-01-18 00:00:00
+FDB-00006,EVT-001,SES-0007,ATT-07715,4,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-19 00:00:00
+FDB-00007,EVT-001,SES-0008,ATT-06041,3,"Decent networking breaks, Wi-Fi dipped briefly during the afternoon panel.",2025-01-19 00:00:00
+FDB-00008,EVT-001,,ATT-08486,4,Loved the networking lounge and AI-curated attendee introductions.,2025-01-18 00:00:00
+FDB-00009,EVT-001,SES-0010,ATT-02734,3,"Decent networking breaks, Wi-Fi dipped briefly during the afternoon panel.",2025-01-18 00:00:00
+FDB-00010,EVT-001,SES-0001,ATT-08444,4,Loved the networking lounge and AI-curated attendee introductions.,2025-01-19 00:00:00
+FDB-00011,EVT-001,SES-0002,ATT-03483,2,Room capacity was tight and overflow seating had limited screen visibility.,2025-01-17 00:00:00
+FDB-00012,EVT-001,,ATT-07924,4,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-19 00:00:00
+FDB-00013,EVT-001,SES-0004,ATT-01828,4,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-17 00:00:00
+FDB-00014,EVT-001,SES-0005,ATT-00538,3,"Good content overall, though the room felt slightly crowded near the back.",2025-01-17 00:00:00
+FDB-00015,EVT-001,SES-0006,ATT-00837,2,Lunch queue was slow between tracks; signage to Hall B could be clearer.,2025-01-18 00:00:00
+FDB-00016,EVT-001,,ATT-08999,2,Session started 10 minutes late due to AV microphone calibration.,2025-01-19 00:00:00
+FDB-00017,EVT-001,SES-0008,ATT-07764,4,Seamless QR check-in and informative breakout sessions.,2025-01-18 00:00:00
+FDB-00018,EVT-001,SES-0009,ATT-04893,5,Seamless QR check-in and informative breakout sessions.,2025-01-18 00:00:00
+FDB-00019,EVT-001,SES-0010,ATT-05930,4,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-17 00:00:00
+FDB-00020,EVT-001,,ATT-07887,5,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-18 00:00:00
+FDB-00021,EVT-001,SES-0002,ATT-08061,5,Loved the networking lounge and AI-curated attendee introductions.,2025-01-17 00:00:00
+FDB-00022,EVT-001,SES-0003,ATT-08109,3,Solid overview of trends; would appreciate deeper technical code walkthroughs.,2025-01-17 00:00:00
+FDB-00023,EVT-001,SES-0004,ATT-06104,5,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-19 00:00:00
+FDB-00024,EVT-001,,ATT-08259,4,Loved the networking lounge and AI-curated attendee introductions.,2025-01-19 00:00:00
+FDB-00025,EVT-001,SES-0006,ATT-01013,4,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-18 00:00:00
+FDB-00026,EVT-001,SES-0007,ATT-08900,5,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-18 00:00:00
+FDB-00027,EVT-001,SES-0008,ATT-08686,3,"Helpful framework slides, wish Q&A lasted 10 minutes longer.",2025-01-18 00:00:00
+FDB-00028,EVT-001,,ATT-06635,4,Seamless QR check-in and informative breakout sessions.,2025-01-18 00:00:00
+FDB-00029,EVT-001,SES-0010,ATT-08225,4,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-19 00:00:00
+FDB-00030,EVT-001,SES-0001,ATT-09771,4,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-19 00:00:00
+FDB-00031,EVT-001,SES-0002,ATT-02218,4,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-19 00:00:00
+FDB-00032,EVT-001,,ATT-06333,5,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-18 00:00:00
+FDB-00033,EVT-001,SES-0004,ATT-07852,3,"Helpful framework slides, wish Q&A lasted 10 minutes longer.",2025-01-17 00:00:00
+FDB-00034,EVT-001,SES-0005,ATT-04469,5,Seamless QR check-in and informative breakout sessions.,2025-01-19 00:00:00
+FDB-00035,EVT-001,SES-0006,ATT-04483,5,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-17 00:00:00
+FDB-00036,EVT-001,,ATT-04198,4,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-17 00:00:00
+FDB-00037,EVT-001,SES-0008,ATT-04595,5,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-18 00:00:00
+FDB-00038,EVT-001,SES-0009,ATT-09650,3,"Decent networking breaks, Wi-Fi dipped briefly during the afternoon panel.",2025-01-19 00:00:00
+FDB-00039,EVT-001,SES-0010,ATT-01634,4,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-17 00:00:00
+FDB-00040,EVT-001,,ATT-00847,4,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-17 00:00:00
+FDB-00041,EVT-001,SES-0002,ATT-09838,3,"Good content overall, though the room felt slightly crowded near the back.",2025-01-19 00:00:00
+FDB-00042,EVT-001,SES-0003,ATT-05147,5,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-17 00:00:00
+FDB-00043,EVT-001,SES-0004,ATT-02858,4,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-19 00:00:00
+FDB-00044,EVT-001,,ATT-07703,4,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-17 00:00:00
+FDB-00045,EVT-001,SES-0006,ATT-02887,4,Seamless QR check-in and informative breakout sessions.,2025-01-18 00:00:00
+FDB-00046,EVT-001,SES-0007,ATT-04168,3,Solid overview of trends; would appreciate deeper technical code walkthroughs.,2025-01-19 00:00:00
+FDB-00047,EVT-001,SES-0008,ATT-05419,4,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-17 00:00:00
+FDB-00048,EVT-001,,ATT-02816,3,"Decent networking breaks, Wi-Fi dipped briefly during the afternoon panel.",2025-01-18 00:00:00
+FDB-00049,EVT-001,SES-0010,ATT-04161,4,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-18 00:00:00
+FDB-00050,EVT-001,SES-0001,ATT-02567,4,Loved the networking lounge and AI-curated attendee introductions.,2025-01-17 00:00:00
+FDB-00051,EVT-001,SES-0002,ATT-00224,5,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-17 00:00:00
+FDB-00052,EVT-001,,ATT-09431,5,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-18 00:00:00
+FDB-00053,EVT-001,SES-0004,ATT-07544,4,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-19 00:00:00
+FDB-00054,EVT-001,SES-0005,ATT-01434,4,Seamless QR check-in and informative breakout sessions.,2025-01-19 00:00:00
+FDB-00055,EVT-001,SES-0006,ATT-06467,4,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-19 00:00:00
+FDB-00056,EVT-001,,ATT-01797,3,"Decent networking breaks, Wi-Fi dipped briefly during the afternoon panel.",2025-01-18 00:00:00
+FDB-00057,EVT-001,SES-0008,ATT-09831,3,"Decent networking breaks, Wi-Fi dipped briefly during the afternoon panel.",2025-01-19 00:00:00
+FDB-00058,EVT-001,SES-0009,ATT-05055,5,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-17 00:00:00
+FDB-00059,EVT-001,SES-0010,ATT-04322,5,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-17 00:00:00
+FDB-00060,EVT-001,,ATT-06834,5,Loved the networking lounge and AI-curated attendee introductions.,2025-01-18 00:00:00
+FDB-00061,EVT-001,SES-0002,ATT-04785,5,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-18 00:00:00
+FDB-00062,EVT-001,SES-0003,ATT-07686,4,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-18 00:00:00
+FDB-00063,EVT-001,SES-0004,ATT-05453,3,"Good content overall, though the room felt slightly crowded near the back.",2025-01-19 00:00:00
+FDB-00064,EVT-001,,ATT-01675,4,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-19 00:00:00
+FDB-00065,EVT-001,SES-0006,ATT-03911,5,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-17 00:00:00
+FDB-00066,EVT-001,SES-0007,ATT-03136,4,Seamless QR check-in and informative breakout sessions.,2025-01-17 00:00:00
+FDB-00067,EVT-001,SES-0008,ATT-06463,1,Expected more advanced case studies rather than introductory material.,2025-01-17 00:00:00
+FDB-00068,EVT-001,,ATT-00602,3,"Decent networking breaks, Wi-Fi dipped briefly during the afternoon panel.",2025-01-17 00:00:00
+FDB-00069,EVT-001,SES-0010,ATT-01310,3,Solid overview of trends; would appreciate deeper technical code walkthroughs.,2025-01-17 00:00:00
+FDB-00070,EVT-001,SES-0001,ATT-04789,5,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-18 00:00:00
+FDB-00071,EVT-001,SES-0002,ATT-00021,5,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-18 00:00:00
+FDB-00072,EVT-001,,ATT-04711,3,"Helpful framework slides, wish Q&A lasted 10 minutes longer.",2025-01-18 00:00:00
+FDB-00073,EVT-001,SES-0004,ATT-07407,4,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-19 00:00:00
+FDB-00074,EVT-001,SES-0005,ATT-07290,3,Solid overview of trends; would appreciate deeper technical code walkthroughs.,2025-01-19 00:00:00
+FDB-00075,EVT-001,SES-0006,ATT-09073,4,Seamless QR check-in and informative breakout sessions.,2025-01-19 00:00:00
+FDB-00076,EVT-001,,ATT-09525,2,Expected more advanced case studies rather than introductory material.,2025-01-19 00:00:00
+FDB-00077,EVT-001,SES-0008,ATT-03180,5,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-18 00:00:00
+FDB-00078,EVT-001,SES-0009,ATT-06559,4,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-19 00:00:00
+FDB-00079,EVT-001,SES-0010,ATT-09886,5,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-17 00:00:00
+FDB-00080,EVT-001,,ATT-00356,5,Seamless QR check-in and informative breakout sessions.,2025-01-17 00:00:00
+FDB-00081,EVT-001,SES-0002,ATT-04130,5,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-18 00:00:00
+FDB-00082,EVT-001,SES-0003,ATT-07210,2,Lunch queue was slow between tracks; signage to Hall B could be clearer.,2025-01-17 00:00:00
+FDB-00083,EVT-001,SES-0004,ATT-07048,5,Loved the networking lounge and AI-curated attendee introductions.,2025-01-17 00:00:00
+FDB-00084,EVT-001,,ATT-05132,4,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-19 00:00:00
+FDB-00085,EVT-001,SES-0006,ATT-05523,3,"Good content overall, though the room felt slightly crowded near the back.",2025-01-18 00:00:00
+FDB-00086,EVT-001,SES-0007,ATT-02828,4,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-19 00:00:00
+FDB-00087,EVT-001,SES-0008,ATT-04644,5,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-18 00:00:00
+FDB-00088,EVT-001,,ATT-08733,4,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-18 00:00:00
+FDB-00089,EVT-001,SES-0010,ATT-06850,4,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-19 00:00:00
+FDB-00090,EVT-001,SES-0001,ATT-08396,4,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-17 00:00:00
+FDB-00091,EVT-001,SES-0002,ATT-09221,4,Seamless QR check-in and informative breakout sessions.,2025-01-19 00:00:00
+FDB-00092,EVT-001,,ATT-05722,4,Seamless QR check-in and informative breakout sessions.,2025-01-18 00:00:00
+FDB-00093,EVT-001,SES-0004,ATT-02494,3,"Good content overall, though the room felt slightly crowded near the back.",2025-01-18 00:00:00
+FDB-00094,EVT-001,SES-0005,ATT-08307,3,"Good content overall, though the room felt slightly crowded near the back.",2025-01-17 00:00:00
+FDB-00095,EVT-001,SES-0006,ATT-05165,4,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-19 00:00:00
+FDB-00096,EVT-001,,ATT-06628,3,Solid overview of trends; would appreciate deeper technical code walkthroughs.,2025-01-17 00:00:00
+FDB-00097,EVT-001,SES-0008,ATT-07134,5,Loved the networking lounge and AI-curated attendee introductions.,2025-01-17 00:00:00
+FDB-00098,EVT-001,SES-0009,ATT-00403,5,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-17 00:00:00
+FDB-00099,EVT-001,SES-0010,ATT-08788,2,Session started 10 minutes late due to AV microphone calibration.,2025-01-17 00:00:00
+FDB-00100,EVT-001,,ATT-05237,4,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-19 00:00:00
+FDB-00101,EVT-001,SES-0002,ATT-00136,5,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-18 00:00:00
+FDB-00102,EVT-001,SES-0003,ATT-06427,2,Session started 10 minutes late due to AV microphone calibration.,2025-01-19 00:00:00
+FDB-00103,EVT-001,SES-0004,ATT-05694,5,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-17 00:00:00
+FDB-00104,EVT-001,,ATT-06711,4,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-19 00:00:00
+FDB-00105,EVT-001,SES-0006,ATT-05135,4,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-19 00:00:00
+FDB-00106,EVT-001,SES-0007,ATT-00612,3,"Good content overall, though the room felt slightly crowded near the back.",2025-01-17 00:00:00
+FDB-00107,EVT-001,SES-0008,ATT-07719,4,Seamless QR check-in and informative breakout sessions.,2025-01-18 00:00:00
+FDB-00108,EVT-001,,ATT-00840,5,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-17 00:00:00
+FDB-00109,EVT-001,SES-0010,ATT-05235,5,Loved the networking lounge and AI-curated attendee introductions.,2025-01-19 00:00:00
+FDB-00110,EVT-001,SES-0001,ATT-07651,4,Loved the networking lounge and AI-curated attendee introductions.,2025-01-19 00:00:00
+FDB-00111,EVT-001,SES-0002,ATT-02535,4,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-17 00:00:00
+FDB-00112,EVT-001,,ATT-02011,4,Seamless QR check-in and informative breakout sessions.,2025-01-18 00:00:00
+FDB-00113,EVT-001,SES-0004,ATT-08739,5,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-19 00:00:00
+FDB-00114,EVT-001,SES-0005,ATT-02202,4,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-18 00:00:00
+FDB-00115,EVT-001,SES-0006,ATT-01018,5,Seamless QR check-in and informative breakout sessions.,2025-01-17 00:00:00
+FDB-00116,EVT-001,,ATT-01593,5,Loved the networking lounge and AI-curated attendee introductions.,2025-01-19 00:00:00
+FDB-00117,EVT-001,SES-0008,ATT-08907,2,Room capacity was tight and overflow seating had limited screen visibility.,2025-01-17 00:00:00
+FDB-00118,EVT-001,SES-0009,ATT-05699,5,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-19 00:00:00
+FDB-00119,EVT-001,SES-0010,ATT-04574,5,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-18 00:00:00
+FDB-00120,EVT-001,,ATT-04951,5,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-17 00:00:00
+FDB-00121,EVT-001,SES-0002,ATT-09385,4,Seamless QR check-in and informative breakout sessions.,2025-01-19 00:00:00
+FDB-00122,EVT-001,SES-0003,ATT-01514,4,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-17 00:00:00
+FDB-00123,EVT-001,SES-0004,ATT-05035,3,"Helpful framework slides, wish Q&A lasted 10 minutes longer.",2025-01-17 00:00:00
+FDB-00124,EVT-001,,ATT-09239,2,Session started 10 minutes late due to AV microphone calibration.,2025-01-18 00:00:00
+FDB-00125,EVT-001,SES-0006,ATT-09327,2,Expected more advanced case studies rather than introductory material.,2025-01-19 00:00:00
+FDB-00126,EVT-001,SES-0007,ATT-03938,5,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-18 00:00:00
+FDB-00127,EVT-001,SES-0008,ATT-01267,5,Seamless QR check-in and informative breakout sessions.,2025-01-18 00:00:00
+FDB-00128,EVT-001,,ATT-00806,4,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-17 00:00:00
+FDB-00129,EVT-001,SES-0010,ATT-01670,5,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-18 00:00:00
+FDB-00130,EVT-001,SES-0001,ATT-06326,4,Seamless QR check-in and informative breakout sessions.,2025-01-17 00:00:00
+FDB-00131,EVT-001,SES-0002,ATT-07903,5,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-18 00:00:00
+FDB-00132,EVT-001,,ATT-01388,3,Solid overview of trends; would appreciate deeper technical code walkthroughs.,2025-01-17 00:00:00
+FDB-00133,EVT-001,SES-0004,ATT-05917,4,Seamless QR check-in and informative breakout sessions.,2025-01-18 00:00:00
+FDB-00134,EVT-001,SES-0005,ATT-05238,4,Loved the networking lounge and AI-curated attendee introductions.,2025-01-17 00:00:00
+FDB-00135,EVT-001,SES-0006,ATT-08404,4,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-17 00:00:00
+FDB-00136,EVT-001,,ATT-09444,3,"Good content overall, though the room felt slightly crowded near the back.",2025-01-19 00:00:00
+FDB-00137,EVT-001,SES-0008,ATT-06887,2,Room capacity was tight and overflow seating had limited screen visibility.,2025-01-18 00:00:00
+FDB-00138,EVT-001,SES-0009,ATT-07758,2,Lunch queue was slow between tracks; signage to Hall B could be clearer.,2025-01-19 00:00:00
+FDB-00139,EVT-001,SES-0010,ATT-09425,1,Expected more advanced case studies rather than introductory material.,2025-01-17 00:00:00
+FDB-00140,EVT-001,,ATT-05263,5,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-17 00:00:00
+FDB-00141,EVT-001,SES-0002,ATT-07561,4,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-18 00:00:00
+FDB-00142,EVT-001,SES-0003,ATT-03318,5,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-18 00:00:00
+FDB-00143,EVT-001,SES-0004,ATT-07349,5,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-18 00:00:00
+FDB-00144,EVT-001,,ATT-08697,4,Seamless QR check-in and informative breakout sessions.,2025-01-18 00:00:00
+FDB-00145,EVT-001,SES-0006,ATT-01736,5,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-17 00:00:00
+FDB-00146,EVT-001,SES-0007,ATT-07475,4,Loved the networking lounge and AI-curated attendee introductions.,2025-01-19 00:00:00
+FDB-00147,EVT-001,SES-0008,ATT-00703,2,Lunch queue was slow between tracks; signage to Hall B could be clearer.,2025-01-19 00:00:00
+FDB-00148,EVT-001,,ATT-04709,4,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-19 00:00:00
+FDB-00149,EVT-001,SES-0010,ATT-00471,5,Loved the networking lounge and AI-curated attendee introductions.,2025-01-19 00:00:00
+FDB-00150,EVT-001,SES-0001,ATT-09794,3,"Good content overall, though the room felt slightly crowded near the back.",2025-01-19 00:00:00
+FDB-00151,EVT-001,SES-0002,ATT-01724,2,Lunch queue was slow between tracks; signage to Hall B could be clearer.,2025-01-17 00:00:00
+FDB-00152,EVT-001,,ATT-03806,3,"Helpful framework slides, wish Q&A lasted 10 minutes longer.",2025-01-17 00:00:00
+FDB-00153,EVT-001,SES-0004,ATT-07055,4,Seamless QR check-in and informative breakout sessions.,2025-01-19 00:00:00
+FDB-00154,EVT-001,SES-0005,ATT-05845,5,Seamless QR check-in and informative breakout sessions.,2025-01-18 00:00:00
+FDB-00155,EVT-001,SES-0006,ATT-07004,2,Room capacity was tight and overflow seating had limited screen visibility.,2025-01-18 00:00:00
+FDB-00156,EVT-001,,ATT-09125,4,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-19 00:00:00
+FDB-00157,EVT-001,SES-0008,ATT-02870,4,Loved the networking lounge and AI-curated attendee introductions.,2025-01-19 00:00:00
+FDB-00158,EVT-001,SES-0009,ATT-08091,5,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-18 00:00:00
+FDB-00159,EVT-001,SES-0010,ATT-05724,5,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-18 00:00:00
+FDB-00160,EVT-001,,ATT-06776,4,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-17 00:00:00
+FDB-00161,EVT-001,SES-0002,ATT-06369,3,Solid overview of trends; would appreciate deeper technical code walkthroughs.,2025-01-17 00:00:00
+FDB-00162,EVT-001,SES-0003,ATT-01752,4,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-17 00:00:00
+FDB-00163,EVT-001,SES-0004,ATT-09122,4,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-17 00:00:00
+FDB-00164,EVT-001,,ATT-00568,1,Room capacity was tight and overflow seating had limited screen visibility.,2025-01-19 00:00:00
+FDB-00165,EVT-001,SES-0006,ATT-01283,2,Lunch queue was slow between tracks; signage to Hall B could be clearer.,2025-01-18 00:00:00
+FDB-00166,EVT-001,SES-0007,ATT-00286,3,"Helpful framework slides, wish Q&A lasted 10 minutes longer.",2025-01-17 00:00:00
+FDB-00167,EVT-001,SES-0008,ATT-02991,5,Loved the networking lounge and AI-curated attendee introductions.,2025-01-17 00:00:00
+FDB-00168,EVT-001,,ATT-08873,2,Room capacity was tight and overflow seating had limited screen visibility.,2025-01-17 00:00:00
+FDB-00169,EVT-001,SES-0010,ATT-06773,4,Loved the networking lounge and AI-curated attendee introductions.,2025-01-19 00:00:00
+FDB-00170,EVT-001,SES-0001,ATT-08334,4,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-19 00:00:00
+FDB-00171,EVT-001,SES-0002,ATT-05062,5,Seamless QR check-in and informative breakout sessions.,2025-01-18 00:00:00
+FDB-00172,EVT-001,,ATT-08634,3,"Helpful framework slides, wish Q&A lasted 10 minutes longer.",2025-01-19 00:00:00
+FDB-00173,EVT-001,SES-0004,ATT-02434,4,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-19 00:00:00
+FDB-00174,EVT-001,SES-0005,ATT-00207,5,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-19 00:00:00
+FDB-00175,EVT-001,SES-0006,ATT-00126,5,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-17 00:00:00
+FDB-00176,EVT-001,,ATT-00875,5,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-19 00:00:00
+FDB-00177,EVT-001,SES-0008,ATT-06575,4,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-17 00:00:00
+FDB-00178,EVT-001,SES-0009,ATT-09529,4,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-17 00:00:00
+FDB-00179,EVT-001,SES-0010,ATT-01644,4,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-17 00:00:00
+FDB-00180,EVT-001,,ATT-01040,4,Loved the networking lounge and AI-curated attendee introductions.,2025-01-18 00:00:00
+FDB-00181,EVT-001,SES-0002,ATT-05394,4,Loved the networking lounge and AI-curated attendee introductions.,2025-01-19 00:00:00
+FDB-00182,EVT-001,SES-0003,ATT-06861,4,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-18 00:00:00
+FDB-00183,EVT-001,SES-0004,ATT-09530,4,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-19 00:00:00
+FDB-00184,EVT-001,,ATT-00793,5,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-19 00:00:00
+FDB-00185,EVT-001,SES-0006,ATT-01550,4,Well-organized multi-track schedule with minimal congestion and great catering.,2025-01-19 00:00:00
+FDB-00186,EVT-001,SES-0007,ATT-09732,4,Seamless QR check-in and informative breakout sessions.,2025-01-19 00:00:00
+FDB-00187,EVT-001,SES-0008,ATT-04343,5,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-17 00:00:00
+FDB-00188,EVT-001,,ATT-07826,4,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-18 00:00:00
+FDB-00189,EVT-001,SES-0010,ATT-05833,4,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-18 00:00:00
+FDB-00190,EVT-001,SES-0001,ATT-01151,5,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-18 00:00:00
+FDB-00191,EVT-001,SES-0002,ATT-06751,3,"Decent networking breaks, Wi-Fi dipped briefly during the afternoon panel.",2025-01-19 00:00:00
+FDB-00192,EVT-001,,ATT-03932,5,The hands-on workshop exceeded expectations; great pacing and real examples.,2025-01-18 00:00:00
+FDB-00193,EVT-001,SES-0004,ATT-08913,5,Seamless QR check-in and informative breakout sessions.,2025-01-18 00:00:00
+FDB-00194,EVT-001,SES-0005,ATT-08363,5,Speaker depth was phenomenal; clear roadmap for enterprise adoption.,2025-01-17 00:00:00
+FDB-00195,EVT-001,SES-0006,ATT-06550,2,Room capacity was tight and overflow seating had limited screen visibility.,2025-01-17 00:00:00
+FDB-00196,EVT-001,,ATT-00044,2,Room capacity was tight and overflow seating had limited screen visibility.,2025-01-17 00:00:00
+FDB-00197,EVT-001,SES-0008,ATT-07283,3,"Good content overall, though the room felt slightly crowded near the back.",2025-01-19 00:00:00
+FDB-00198,EVT-001,SES-0009,ATT-03289,3,"Good content overall, though the room felt slightly crowded near the back.",2025-01-18 00:00:00
+FDB-00199,EVT-001,SES-0010,ATT-02751,4,Outstanding keynote with actionable takeaways on architecture and ROI.,2025-01-17 00:00:00
+FDB-00200,EVT-001,,ATT-06017,3,"Helpful framework slides, wish Q&A lasted 10 minutes longer.",2025-01-17 00:00:00

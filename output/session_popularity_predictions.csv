@@ -1,0 +1,911 @@
+session_id,event_id,title,capacity,actual_attendance,occupancy_pct,predicted_attendance,predicted_occupancy_pct
+SES-0898,EVT-090,Kubernetes & Cloud Security: Breakout Deep Dive #8,80,41,51.25,31,38.5
+SES-0450,EVT-045,LLM Agents & Generative AI: Panel Deep Dive #10,80,21,26.25,22,27.9
+SES-0343,EVT-035,MLOps & Kubernetes: Breakout Deep Dive #3,180,14,7.777777777777778,22,12.3
+SES-0768,EVT-077,LLM Agents & Predictive Analytics: Panel Deep Dive #8,80,23,28.75,28,34.9
+SES-0817,EVT-082,Recommendation Systems & Growth Hacking: Breakout Deep Dive #7,180,21,11.666666666666666,26,14.3
+SES-0870,EVT-087,Generative AI & Computer Vision: Breakout Deep Dive #10,80,12,15.0,16,19.4
+SES-0534,EVT-054,Cloud Security & Executive Leadership: Breakout Deep Dive #4,128,3,2.34375,13,10.5
+SES-0266,EVT-027,MLOps & Data Mesh: Breakout Deep Dive #6,80,12,15.0,17,20.9
+SES-0936,EVT-094,Executive Leadership & Zero Trust: Panel Deep Dive #6,80,24,30.0,27,33.4
+SES-0767,EVT-077,Generative AI & Product Analytics: Workshop Deep Dive #7,80,28,35.0,25,31.8
+SES-0548,EVT-055,MLOps & Predictive Analytics: Networking Deep Dive #8,48,21,43.75,19,39.4
+SES-0939,EVT-094,Generative AI & Computer Vision: Breakout Deep Dive #9,80,13,16.25,16,20.1
+SES-0068,EVT-007,Predictive Analytics & MLOps: Breakout Deep Dive #8,288,35,12.152777777777779,28,9.6
+SES-0142,EVT-015,Executive Leadership & Zero Trust: Networking Deep Dive #2,48,16,33.333333333333336,16,33.2
+SES-0306,EVT-031,Recommendation Systems & LLM Agents: Panel Deep Dive #6,208,34,16.346153846153847,22,10.6
+SES-0759,EVT-076,LLM Agents & Predictive Analytics: Networking Deep Dive #9,48,33,68.75,33,69.1
+SES-0031,EVT-004,Recommendation Systems & Data Mesh: Keynote Deep Dive #1,180,72,40.0,47,25.9
+SES-0440,EVT-044,Generative AI & Executive Leadership: Workshop Deep Dive #10,48,26,54.166666666666664,23,48.5
+SES-0654,EVT-066,Executive Leadership & Zero Trust: Breakout Deep Dive #4,80,18,22.5,20,24.8
+SES-0501,EVT-051,Recommendation Systems & Growth Hacking: Keynote Deep Dive #1,250,26,10.4,28,11.3
+SES-0299,EVT-030,Data Mesh & Recommendation Systems: Workshop Deep Dive #9,80,22,27.5,23,29.2
+SES-0214,EVT-022,MLOps & Kubernetes: Panel Deep Dive #4,48,26,54.166666666666664,24,50.8
+SES-0245,EVT-025,Event ROI & Product Analytics: Networking Deep Dive #5,80,25,31.25,23,28.3
+SES-0468,EVT-047,Recommendation Systems & Generative AI: Networking Deep Dive #8,48,8,16.666666666666668,11,23.6
+SES-0493,EVT-050,Executive Leadership & Event ROI: Panel Deep Dive #3,80,32,40.0,18,22.6
+SES-0842,EVT-085,Event ROI & Product Analytics: Breakout Deep Dive #2,288,13,4.513888888888889,21,7.4
+SES-0351,EVT-036,MLOps & Recommendation Systems: Keynote Deep Dive #1,260,33,12.692307692307692,34,13.2
+SES-0700,EVT-070,MLOps & Serverless: Workshop Deep Dive #10,208,12,5.769230769230769,19,9.0
+SES-0728,EVT-073,Predictive Analytics & Data Mesh: Networking Deep Dive #8,180,28,15.555555555555555,25,14.1
+SES-0303,EVT-031,Generative AI & Computer Vision: Panel Deep Dive #3,208,16,7.6923076923076925,19,8.9
+SES-0040,EVT-004,Cloud Security & Kubernetes: Breakout Deep Dive #10,128,39,30.46875,33,25.7
+SES-0492,EVT-050,Product Analytics & Generative AI: Panel Deep Dive #2,80,11,13.75,13,16.6
+SES-0219,EVT-022,Predictive Analytics & Recommendation Systems: Networking Deep Dive #9,48,16,33.333333333333336,15,31.5
+SES-0739,EVT-074,Event ROI & Recommendation Systems: Panel Deep Dive #9,288,33,11.458333333333334,34,11.7
+SES-0347,EVT-035,Generative AI & Event ROI: Networking Deep Dive #7,180,18,10.0,19,10.7
+SES-0671,EVT-068,Kubernetes & Cloud Security: Keynote Deep Dive #1,80,17,21.25,19,24.0
+SES-0649,EVT-065,Kubernetes & MLOps: Workshop Deep Dive #9,128,23,17.96875,23,17.7
+SES-0024,EVT-003,Generative AI & Predictive Analytics: Breakout Deep Dive #4,80,47,58.75,44,54.9
+SES-0339,EVT-034,Generative AI & Predictive Analytics: Breakout Deep Dive #9,120,23,19.166666666666668,22,18.7
+SES-0530,EVT-053,MLOps & Data Mesh: Breakout Deep Dive #10,80,20,25.0,18,23.0
+SES-0216,EVT-022,Zero Trust & Cloud Security: Panel Deep Dive #6,48,8,16.666666666666668,11,22.5
+SES-0371,EVT-038,Executive Leadership & Cloud Security: Keynote Deep Dive #1,80,36,45.0,28,34.6
+SES-0064,EVT-007,Product Analytics & Recommendation Systems: Breakout Deep Dive #4,180,40,22.22222222222222,36,20.0
+SES-0087,EVT-009,Cloud Security & Zero Trust: Networking Deep Dive #7,180,12,6.666666666666667,17,9.5
+SES-0782,EVT-079,Cloud Security & Executive Leadership: Workshop Deep Dive #2,80,34,42.5,29,35.9
+SES-0236,EVT-024,Executive Leadership & Event ROI: Panel Deep Dive #6,80,28,35.0,27,34.3
+SES-0313,EVT-032,Recommendation Systems & Product Analytics: Workshop Deep Dive #3,80,31,38.75,26,33.0
+SES-0071,EVT-008,Event ROI & Growth Hacking: Keynote Deep Dive #1,80,15,18.75,23,28.5
+SES-0360,EVT-036,Zero Trust & Executive Leadership: Panel Deep Dive #10,128,23,17.96875,24,18.5
+SES-0397,EVT-040,Recommendation Systems & Event ROI: Panel Deep Dive #7,48,20,41.666666666666664,20,41.2
+SES-0781,EVT-079,Executive Leadership & Cloud Security: Keynote Deep Dive #1,162,10,6.172839506172839,16,10.0
+SES-0670,EVT-067,Product Analytics & Growth Hacking: Breakout Deep Dive #10,80,17,21.25,18,22.0
+SES-0498,EVT-050,Cloud Security & Zero Trust: Breakout Deep Dive #8,120,9,7.5,13,11.0
+SES-0620,EVT-062,Generative AI & Executive Leadership: Workshop Deep Dive #10,128,29,22.65625,25,19.4
+SES-0267,EVT-027,Executive Leadership & Zero Trust: Networking Deep Dive #7,180,11,6.111111111111111,19,10.3
+SES-0073,EVT-008,Recommendation Systems & Growth Hacking: Networking Deep Dive #3,80,75,93.75,50,61.9
+SES-0138,EVT-014,Executive Leadership & Zero Trust: Panel Deep Dive #8,80,27,33.75,25,31.8
+SES-0140,EVT-014,Generative AI & Event ROI: Networking Deep Dive #10,80,6,7.5,12,14.4
+SES-0823,EVT-083,MLOps & Kubernetes: Breakout Deep Dive #3,48,28,58.333333333333336,26,55.0
+SES-0568,EVT-057,Event ROI & Growth Hacking: Networking Deep Dive #8,48,15,31.25,17,34.6
+SES-0886,EVT-089,Growth Hacking & Event ROI: Panel Deep Dive #6,288,26,9.027777777777779,29,9.9
+SES-0045,EVT-005,Executive Leadership & Cloud Security: Panel Deep Dive #5,180,50,27.77777777777778,42,23.3
+SES-0748,EVT-075,Recommendation Systems & Growth Hacking: Panel Deep Dive #8,48,26,54.166666666666664,28,58.4
+SES-0545,EVT-055,Event ROI & Executive Leadership: Panel Deep Dive #5,48,15,31.25,17,36.4
+SES-0248,EVT-025,Recommendation Systems & Data Mesh: Panel Deep Dive #8,80,12,15.0,18,22.7
+SES-0166,EVT-017,Recommendation Systems & Event ROI: Breakout Deep Dive #6,288,20,6.944444444444445,17,6.0
+SES-0915,EVT-092,Generative AI & Predictive Analytics: Workshop Deep Dive #5,48,22,45.833333333333336,20,42.7
+SES-0508,EVT-051,Event ROI & Product Analytics: Workshop Deep Dive #8,80,10,12.5,14,18.1
+SES-0919,EVT-092,Growth Hacking & Product Analytics: Breakout Deep Dive #9,48,12,25.0,15,30.4
+SES-0334,EVT-034,Cloud Security & MLOps: Networking Deep Dive #4,180,15,8.333333333333334,20,11.2
+SES-0441,EVT-045,Generative AI & Event ROI: Keynote Deep Dive #1,162,41,25.308641975308642,27,16.7
+SES-0828,EVT-083,LLM Agents & Recommendation Systems: Networking Deep Dive #8,48,23,47.916666666666664,23,47.4
+SES-0608,EVT-061,Predictive Analytics & MLOps: Networking Deep Dive #8,208,30,14.423076923076923,26,12.7
+SES-0742,EVT-075,Recommendation Systems & MLOps: Breakout Deep Dive #2,48,19,39.583333333333336,21,42.8
+SES-0320,EVT-032,Event ROI & Product Analytics: Workshop Deep Dive #10,80,12,15.0,24,29.6
+SES-0459,EVT-046,Predictive Analytics & Computer Vision: Breakout Deep Dive #9,80,17,21.25,23,28.2
+SES-0884,EVT-089,MLOps & Data Mesh: Networking Deep Dive #4,288,21,7.291666666666667,20,7.1
+SES-0282,EVT-029,Kubernetes & MLOps: Breakout Deep Dive #2,128,15,11.71875,18,14.1
+SES-0746,EVT-075,Recommendation Systems & Predictive Analytics: Breakout Deep Dive #6,48,51,100.0,40,84.1
+SES-0061,EVT-007,Event ROI & Product Analytics: Keynote Deep Dive #1,180,14,7.777777777777778,21,11.8
+SES-0431,EVT-044,Generative AI & LLM Agents: Keynote Deep Dive #1,97,17,17.52577319587629,18,19.0
+SES-0199,EVT-020,Recommendation Systems & Product Analytics: Breakout Deep Dive #9,80,17,21.25,17,21.8
+SES-0291,EVT-030,Zero Trust & Cloud Security: Keynote Deep Dive #1,80,8,10.0,21,26.3
+SES-0137,EVT-014,MLOps & Data Mesh: Panel Deep Dive #7,80,23,28.75,15,19.0
+SES-0067,EVT-007,Kubernetes & MLOps: Networking Deep Dive #7,288,22,7.638888888888889,23,8.0
+SES-0328,EVT-033,Recommendation Systems & Growth Hacking: Workshop Deep Dive #8,128,15,11.71875,23,18.2
+SES-0260,EVT-026,Product Analytics & Executive Leadership: Panel Deep Dive #10,48,8,16.666666666666668,12,25.6
+SES-0473,EVT-048,Predictive Analytics & LLM Agents: Workshop Deep Dive #3,48,23,47.916666666666664,17,35.9
+SES-0111,EVT-012,Zero Trust & Executive Leadership: Keynote Deep Dive #1,250,11,4.4,16,6.4
+SES-0704,EVT-071,Predictive Analytics & MLOps: Panel Deep Dive #4,48,16,33.333333333333336,16,33.1
+SES-0232,EVT-024,Recommendation Systems & Computer Vision: Networking Deep Dive #2,80,21,26.25,26,32.7
+SES-0737,EVT-074,Data Mesh & Recommendation Systems: Breakout Deep Dive #7,288,16,5.555555555555555,18,6.4
+SES-0261,EVT-027,Kubernetes & Serverless: Keynote Deep Dive #1,80,23,28.75,20,25.6
+SES-0300,EVT-030,Zero Trust & Cloud Security: Networking Deep Dive #10,80,40,50.0,29,36.3
+SES-0439,EVT-044,Recommendation Systems & Growth Hacking: Breakout Deep Dive #9,48,21,43.75,21,44.7
+SES-0615,EVT-062,Computer Vision & LLM Agents: Panel Deep Dive #5,128,16,12.5,21,16.6
+SES-0859,EVT-086,Recommendation Systems & Growth Hacking: Breakout Deep Dive #9,250,26,10.4,19,7.4
+SES-0077,EVT-008,Data Mesh & Predictive Analytics: Breakout Deep Dive #7,80,33,41.25,29,36.6
+SES-0276,EVT-028,Zero Trust & Executive Leadership: Panel Deep Dive #6,128,19,14.84375,23,17.8
+SES-0315,EVT-032,Generative AI & LLM Agents: Networking Deep Dive #5,80,45,56.25,36,45.0
+SES-0169,EVT-017,MLOps & Serverless: Workshop Deep Dive #9,250,15,6.0,15,6.2
+SES-0228,EVT-023,LLM Agents & Generative AI: Breakout Deep Dive #8,80,23,28.75,28,34.5
+SES-0391,EVT-040,Event ROI & Product Analytics: Keynote Deep Dive #1,97,11,11.34020618556701,13,13.1
+SES-0845,EVT-085,Event ROI & Product Analytics: Breakout Deep Dive #5,288,12,4.166666666666667,9,3.2
+SES-0345,EVT-035,Executive Leadership & Zero Trust: Workshop Deep Dive #5,180,23,12.777777777777779,24,13.1
+SES-0627,EVT-063,Cloud Security & Zero Trust: Breakout Deep Dive #7,80,32,40.0,29,36.5
+SES-0897,EVT-090,Computer Vision & Recommendation Systems: Breakout Deep Dive #7,80,20,25.0,24,29.4
+SES-0590,EVT-059,Predictive Analytics & Data Mesh: Networking Deep Dive #10,128,6,4.6875,15,11.5
+SES-0780,EVT-078,Cloud Security & Executive Leadership: Panel Deep Dive #10,208,28,13.461538461538462,34,16.2
+SES-0614,EVT-062,Executive Leadership & Event ROI: Breakout Deep Dive #4,128,23,17.96875,20,15.5
+SES-0212,EVT-022,MLOps & Cloud Security: Panel Deep Dive #2,48,14,29.166666666666668,18,37.5
+SES-0295,EVT-030,Recommendation Systems & Growth Hacking: Breakout Deep Dive #5,80,30,37.5,27,34.3
+SES-0211,EVT-022,MLOps & Serverless: Keynote Deep Dive #1,97,10,10.309278350515465,11,11.8
+SES-0710,EVT-071,Data Mesh & Predictive Analytics: Panel Deep Dive #10,48,16,33.333333333333336,17,35.5
+SES-0287,EVT-029,Generative AI & Executive Leadership: Panel Deep Dive #7,128,23,17.96875,19,14.5
+SES-0831,EVT-084,MLOps & Cloud Security: Keynote Deep Dive #1,260,29,11.153846153846153,29,11.1
+SES-0589,EVT-059,MLOps & Cloud Security: Breakout Deep Dive #9,128,14,10.9375,16,12.8
+SES-0558,EVT-056,Zero Trust & Executive Leadership: Networking Deep Dive #8,128,11,8.59375,20,15.6
+SES-0926,EVT-093,Data Mesh & Recommendation Systems: Breakout Deep Dive #6,288,17,5.902777777777778,20,6.8
+SES-0097,EVT-010,Event ROI & Growth Hacking: Breakout Deep Dive #7,128,18,14.0625,19,15.0
+SES-0783,EVT-079,Cloud Security & Executive Leadership: Networking Deep Dive #3,80,29,36.25,28,35.1
+SES-0121,EVT-013,Cloud Security & Serverless: Keynote Deep Dive #1,180,19,10.555555555555555,20,11.1
+SES-0332,EVT-034,MLOps & Kubernetes: Panel Deep Dive #2,180,22,12.222222222222221,21,11.9
+SES-0639,EVT-064,Computer Vision & Recommendation Systems: Workshop Deep Dive #9,80,20,25.0,24,30.3
+SES-0540,EVT-054,Executive Leadership & Cloud Security: Networking Deep Dive #10,128,25,19.53125,19,14.9
+SES-0255,EVT-026,Recommendation Systems & LLM Agents: Breakout Deep Dive #5,48,32,66.66666666666667,26,53.4
+SES-0335,EVT-034,Data Mesh & MLOps: Breakout Deep Dive #5,180,16,8.88888888888889,19,10.4
+SES-0079,EVT-008,Recommendation Systems & Event ROI: Panel Deep Dive #9,80,43,53.75,37,46.5
+SES-0193,EVT-020,Recommendation Systems & MLOps: Panel Deep Dive #3,80,19,23.75,17,21.3
+SES-0209,EVT-021,Generative AI & Executive Leadership: Workshop Deep Dive #9,80,29,36.25,30,38.1
+SES-0175,EVT-018,Growth Hacking & Recommendation Systems: Breakout Deep Dive #5,250,44,17.6,46,18.3
+SES-0310,EVT-031,Recommendation Systems & Growth Hacking: Breakout Deep Dive #10,208,19,9.134615384615385,12,6.0
+SES-0634,EVT-064,Serverless & MLOps: Breakout Deep Dive #4,80,24,30.0,25,30.9
+SES-0518,EVT-052,Event ROI & Product Analytics: Breakout Deep Dive #8,128,12,9.375,18,14.1
+SES-0504,EVT-051,Generative AI & Computer Vision: Workshop Deep Dive #4,128,14,10.9375,19,14.8
+SES-0066,EVT-007,Generative AI & Computer Vision: Networking Deep Dive #6,180,38,21.11111111111111,33,18.2
+SES-0378,EVT-038,Cloud Security & Executive Leadership: Panel Deep Dive #8,48,42,87.5,38,79.5
+SES-0678,EVT-068,Cloud Security & Zero Trust: Networking Deep Dive #8,48,21,43.75,20,40.9
+SES-0725,EVT-073,Event ROI & Executive Leadership: Breakout Deep Dive #5,180,37,20.555555555555557,33,18.2
+SES-0324,EVT-033,Recommendation Systems & Predictive Analytics: Breakout Deep Dive #4,128,30,23.4375,32,25.3
+SES-0861,EVT-087,Generative AI & Computer Vision: Keynote Deep Dive #1,80,15,18.75,14,17.9
+SES-0368,EVT-037,MLOps & Predictive Analytics: Networking Deep Dive #8,180,12,6.666666666666667,16,8.8
+SES-0312,EVT-032,Growth Hacking & Product Analytics: Workshop Deep Dive #2,80,22,27.5,26,33.0
+SES-0050,EVT-005,Predictive Analytics & Data Mesh: Panel Deep Dive #10,180,24,13.333333333333334,24,13.4
+SES-0693,EVT-070,Event ROI & Product Analytics: Breakout Deep Dive #3,208,22,10.576923076923077,25,12.1
+SES-0691,EVT-070,Generative AI & Executive Leadership: Keynote Deep Dive #1,400,20,5.0,17,4.2
+SES-0830,EVT-083,MLOps & Data Mesh: Breakout Deep Dive #10,48,14,29.166666666666668,17,34.9
+SES-0281,EVT-029,MLOps & Serverless: Keynote Deep Dive #1,260,21,8.076923076923077,25,9.6
+SES-0935,EVT-094,Data Mesh & MLOps: Networking Deep Dive #5,80,19,23.75,21,25.7
+SES-0301,EVT-031,Computer Vision & Recommendation Systems: Keynote Deep Dive #1,400,37,9.25,46,11.5
+SES-0488,EVT-049,Recommendation Systems & MLOps: Workshop Deep Dive #8,80,26,32.5,23,28.2
+SES-0034,EVT-004,Serverless & Kubernetes: Workshop Deep Dive #4,128,46,35.9375,37,29.1
+SES-0032,EVT-004,MLOps & Recommendation Systems: Workshop Deep Dive #2,128,68,53.125,64,49.7
+SES-0709,EVT-071,Kubernetes & Cloud Security: Breakout Deep Dive #9,48,24,50.0,19,40.0
+SES-0412,EVT-042,Computer Vision & Generative AI: Breakout Deep Dive #2,208,21,10.096153846153847,22,10.8
+SES-0533,EVT-054,Executive Leadership & Zero Trust: Breakout Deep Dive #3,128,9,7.03125,16,12.6
+SES-0938,EVT-094,Product Analytics & Event ROI: Breakout Deep Dive #8,80,16,20.0,15,18.8
+SES-0110,EVT-011,Recommendation Systems & Predictive Analytics: Breakout Deep Dive #10,250,30,12.0,20,8.0
+SES-0078,EVT-008,Zero Trust & Cloud Security: Breakout Deep Dive #8,80,46,57.5,41,51.4
+SES-0352,EVT-036,Data Mesh & MLOps: Breakout Deep Dive #2,128,14,10.9375,17,13.3
+SES-0210,EVT-021,Generative AI & Recommendation Systems: Panel Deep Dive #10,80,24,30.0,19,23.6
+SES-0083,EVT-009,Kubernetes & Serverless: Networking Deep Dive #3,180,21,11.666666666666666,21,11.8
+SES-0327,EVT-033,Zero Trust & Executive Leadership: Workshop Deep Dive #7,128,8,6.25,20,15.9
+SES-0437,EVT-044,MLOps & Recommendation Systems: Breakout Deep Dive #7,48,18,37.5,21,43.2
+SES-0240,EVT-024,Executive Leadership & Cloud Security: Breakout Deep Dive #10,80,20,25.0,18,22.6
+SES-0527,EVT-053,Event ROI & Generative AI: Breakout Deep Dive #7,80,20,25.0,19,24.1
+SES-0878,EVT-088,Generative AI & Product Analytics: Networking Deep Dive #8,80,26,32.5,24,29.9
+SES-0552,EVT-056,Product Analytics & Recommendation Systems: Breakout Deep Dive #2,128,25,19.53125,23,18.2
+SES-0006,EVT-001,Predictive Analytics & LLM Agents: Panel Deep Dive #6,128,91,71.09375,78,60.8
+SES-0055,EVT-006,Product Analytics & Event ROI: Workshop Deep Dive #5,128,42,32.8125,30,23.3
+SES-0543,EVT-055,Executive Leadership & Product Analytics: Breakout Deep Dive #3,48,27,56.25,26,54.4
+SES-0626,EVT-063,MLOps & Recommendation Systems: Breakout Deep Dive #6,80,20,25.0,16,19.4
+SES-0329,EVT-033,Executive Leadership & Product Analytics: Breakout Deep Dive #9,128,16,12.5,16,12.2
+SES-0727,EVT-073,Cloud Security & Serverless: Networking Deep Dive #7,180,23,12.777777777777779,22,12.2
+SES-0098,EVT-010,Generative AI & Executive Leadership: Panel Deep Dive #8,128,21,16.40625,19,14.9
+SES-0754,EVT-076,Serverless & Kubernetes: Breakout Deep Dive #4,48,22,45.833333333333336,28,57.7
+SES-0790,EVT-079,Product Analytics & Recommendation Systems: Breakout Deep Dive #10,80,24,30.0,26,32.1
+SES-0601,EVT-061,Product Analytics & Generative AI: Keynote Deep Dive #1,400,20,5.0,22,5.4
+SES-0901,EVT-091,Growth Hacking & Event ROI: Keynote Deep Dive #1,97,2,2.0618556701030926,7,6.9
+SES-0456,EVT-046,Cloud Security & Executive Leadership: Networking Deep Dive #6,80,11,13.75,17,20.7
+SES-0818,EVT-082,Product Analytics & Generative AI: Breakout Deep Dive #8,180,41,22.77777777777778,33,18.2
+SES-0026,EVT-003,Predictive Analytics & Data Mesh: Breakout Deep Dive #6,80,22,27.5,27,33.2
+SES-0085,EVT-009,Serverless & Kubernetes: Breakout Deep Dive #5,180,20,11.11111111111111,19,10.7
+SES-0011,EVT-002,MLOps & Cloud Security: Keynote Deep Dive #1,260,46,17.692307692307693,31,12.1
+SES-0638,EVT-064,Generative AI & Product Analytics: Breakout Deep Dive #8,80,13,16.25,19,23.3
+SES-0251,EVT-026,Executive Leadership & Generative AI: Keynote Deep Dive #1,97,47,48.45360824742268,45,46.7
+SES-0923,EVT-093,Event ROI & Executive Leadership: Networking Deep Dive #3,288,15,5.208333333333333,17,6.0
+SES-0776,EVT-078,Product Analytics & Event ROI: Breakout Deep Dive #6,208,15,7.211538461538462,21,10.0
+SES-0619,EVT-062,Recommendation Systems & Event ROI: Workshop Deep Dive #9,128,18,14.0625,20,15.8
+SES-0119,EVT-012,Predictive Analytics & Data Mesh: Workshop Deep Dive #9,250,9,3.6,15,6.1
+SES-0839,EVT-084,Data Mesh & Recommendation Systems: Panel Deep Dive #9,128,24,18.75,23,18.2
+SES-0322,EVT-033,Product Analytics & Executive Leadership: Networking Deep Dive #2,128,36,28.125,34,26.6
+SES-0030,EVT-003,LLM Agents & Computer Vision: Networking Deep Dive #10,80,16,20.0,21,26.0
+SES-0056,EVT-006,Executive Leadership & Event ROI: Networking Deep Dive #6,128,35,27.34375,24,18.6
+SES-0435,EVT-044,Recommendation Systems & Computer Vision: Breakout Deep Dive #5,48,5,10.416666666666666,15,31.4
+SES-0297,EVT-030,Predictive Analytics & Recommendation Systems: Workshop Deep Dive #7,80,27,33.75,25,30.7
+SES-0624,EVT-063,Generative AI & Computer Vision: Breakout Deep Dive #4,80,12,15.0,16,20.5
+SES-0417,EVT-042,LLM Agents & Computer Vision: Panel Deep Dive #7,208,10,4.8076923076923075,21,10.3
+SES-0197,EVT-020,Predictive Analytics & Recommendation Systems: Panel Deep Dive #7,80,20,25.0,18,22.2
+SES-0609,EVT-061,Zero Trust & Executive Leadership: Breakout Deep Dive #9,208,25,12.01923076923077,21,10.1
+SES-0082,EVT-009,Cloud Security & Serverless: Networking Deep Dive #2,180,22,12.222222222222221,19,10.7
+SES-0353,EVT-036,MLOps & Recommendation Systems: Workshop Deep Dive #3,128,24,18.75,22,17.3
+SES-0382,EVT-039,Data Mesh & Predictive Analytics: Breakout Deep Dive #2,180,19,10.555555555555555,17,9.4
+SES-0873,EVT-088,Kubernetes & Cloud Security: Networking Deep Dive #3,80,40,50.0,37,45.8
+SES-0464,EVT-047,Recommendation Systems & Predictive Analytics: Breakout Deep Dive #4,48,8,16.666666666666668,11,22.9
+SES-0826,EVT-083,Growth Hacking & Event ROI: Networking Deep Dive #6,48,49,100.0,47,98.6
+SES-0205,EVT-021,Serverless & MLOps: Workshop Deep Dive #5,250,21,8.4,20,8.0
+SES-0661,EVT-067,Executive Leadership & Cloud Security: Keynote Deep Dive #1,162,26,16.049382716049383,25,15.6
+SES-0674,EVT-068,Event ROI & Executive Leadership: Networking Deep Dive #4,48,14,29.166666666666668,19,39.2
+SES-0292,EVT-030,Executive Leadership & Zero Trust: Networking Deep Dive #2,80,18,22.5,23,29.2
+SES-0847,EVT-085,Serverless & MLOps: Workshop Deep Dive #7,180,24,13.333333333333334,20,11.2
+SES-0554,EVT-056,Generative AI & Product Analytics: Workshop Deep Dive #4,128,11,8.59375,24,18.4
+SES-0364,EVT-037,Growth Hacking & Product Analytics: Breakout Deep Dive #4,180,21,11.666666666666666,18,10.2
+SES-0866,EVT-087,Predictive Analytics & Recommendation Systems: Workshop Deep Dive #6,80,8,10.0,10,12.5
+SES-0855,EVT-086,Computer Vision & LLM Agents: Workshop Deep Dive #5,288,8,2.7777777777777777,12,4.2
+SES-0838,EVT-084,MLOps & Kubernetes: Breakout Deep Dive #8,128,20,15.625,26,20.3
+SES-0815,EVT-082,Data Mesh & Recommendation Systems: Networking Deep Dive #5,180,7,3.888888888888889,16,9.0
+SES-0539,EVT-054,Data Mesh & Predictive Analytics: Panel Deep Dive #9,128,27,21.09375,21,16.7
+SES-0497,EVT-050,Recommendation Systems & Predictive Analytics: Networking Deep Dive #7,120,22,18.333333333333332,17,13.9
+SES-0293,EVT-030,Executive Leadership & Zero Trust: Breakout Deep Dive #3,80,18,22.5,22,28.1
+SES-0376,EVT-038,Cloud Security & MLOps: Panel Deep Dive #6,48,21,43.75,31,63.8
+SES-0560,EVT-056,Generative AI & Event ROI: Breakout Deep Dive #10,128,48,37.5,44,34.1
+SES-0772,EVT-078,Growth Hacking & Event ROI: Workshop Deep Dive #2,208,35,16.826923076923077,28,13.7
+SES-0656,EVT-066,Executive Leadership & Generative AI: Breakout Deep Dive #6,80,32,40.0,26,32.4
+SES-0008,EVT-001,Recommendation Systems & Predictive Analytics: Networking Deep Dive #8,128,48,37.5,34,26.9
+SES-0762,EVT-077,Predictive Analytics & Computer Vision: Workshop Deep Dive #2,80,15,18.75,23,29.1
+SES-0156,EVT-016,Zero Trust & Cloud Security: Breakout Deep Dive #6,80,14,17.5,14,17.8
+SES-0358,EVT-036,Serverless & MLOps: Workshop Deep Dive #8,128,7,5.46875,19,15.2
+SES-0603,EVT-061,Executive Leadership & Event ROI: Panel Deep Dive #3,208,43,20.673076923076923,35,16.7
+SES-0102,EVT-011,Recommendation Systems & Computer Vision: Workshop Deep Dive #2,120,13,10.833333333333334,15,12.5
+SES-0200,EVT-020,Event ROI & Generative AI: Panel Deep Dive #10,80,20,25.0,18,22.8
+SES-0735,EVT-074,Predictive Analytics & Recommendation Systems: Workshop Deep Dive #5,288,29,10.069444444444445,28,9.8
+SES-0510,EVT-051,Recommendation Systems & Predictive Analytics: Networking Deep Dive #10,80,25,31.25,18,22.4
+SES-0307,EVT-031,Serverless & Kubernetes: Panel Deep Dive #7,208,26,12.5,20,9.5
+SES-0763,EVT-077,Recommendation Systems & Predictive Analytics: Workshop Deep Dive #3,80,60,75.0,37,45.7
+SES-0738,EVT-074,Zero Trust & Executive Leadership: Panel Deep Dive #8,288,43,14.930555555555555,37,12.9
+SES-0771,EVT-078,Recommendation Systems & Growth Hacking: Keynote Deep Dive #1,250,5,2.0,15,6.0
+SES-0786,EVT-079,Recommendation Systems & Generative AI: Workshop Deep Dive #6,80,25,31.25,26,31.9
+SES-0413,EVT-042,LLM Agents & Recommendation Systems: Breakout Deep Dive #3,208,16,7.6923076923076925,17,8.2
+SES-0003,EVT-001,Generative AI & LLM Agents: Networking Deep Dive #3,128,54,42.1875,60,47.1
+SES-0475,EVT-048,Growth Hacking & Recommendation Systems: Breakout Deep Dive #5,48,7,14.583333333333334,9,19.6
+SES-0905,EVT-091,Generative AI & Executive Leadership: Workshop Deep Dive #5,48,15,31.25,15,32.2
+SES-0505,EVT-051,Kubernetes & Cloud Security: Workshop Deep Dive #5,128,24,18.75,19,15.2
+SES-0927,EVT-093,Cloud Security & Zero Trust: Breakout Deep Dive #7,288,28,9.722222222222221,22,7.7
+SES-0159,EVT-016,Generative AI & Computer Vision: Breakout Deep Dive #9,80,17,21.25,17,21.7
+SES-0536,EVT-054,Executive Leadership & Product Analytics: Breakout Deep Dive #6,128,15,11.71875,17,13.3
+SES-0877,EVT-088,Recommendation Systems & Product Analytics: Workshop Deep Dive #7,80,23,28.75,23,29.1
+SES-0650,EVT-065,MLOps & Predictive Analytics: Breakout Deep Dive #10,128,16,12.5,13,10.5
+SES-0623,EVT-063,Executive Leadership & Cloud Security: Panel Deep Dive #3,80,17,21.25,17,21.7
+SES-0451,EVT-046,Kubernetes & Serverless: Keynote Deep Dive #1,80,17,21.25,14,18.0
+SES-0816,EVT-082,Cloud Security & Executive Leadership: Breakout Deep Dive #6,180,19,10.555555555555555,24,13.4
+SES-0455,EVT-046,Data Mesh & MLOps: Workshop Deep Dive #5,80,16,20.0,15,18.5
+SES-0541,EVT-055,Event ROI & Executive Leadership: Keynote Deep Dive #1,97,9,9.278350515463918,17,17.2
+SES-0698,EVT-070,Product Analytics & Generative AI: Panel Deep Dive #8,208,29,13.942307692307692,31,15.1
+SES-0363,EVT-037,Serverless & Kubernetes: Workshop Deep Dive #3,180,10,5.555555555555555,18,10.0
+SES-0366,EVT-037,Generative AI & Predictive Analytics: Breakout Deep Dive #6,180,21,11.666666666666666,13,7.4
+SES-0597,EVT-060,Recommendation Systems & Computer Vision: Networking Deep Dive #7,180,25,13.88888888888889,18,10.2
+SES-0555,EVT-056,Generative AI & Recommendation Systems: Workshop Deep Dive #5,128,25,19.53125,21,16.7
+SES-0695,EVT-070,Predictive Analytics & Recommendation Systems: Networking Deep Dive #5,208,30,14.423076923076923,20,9.5
+SES-0213,EVT-022,Kubernetes & Cloud Security: Breakout Deep Dive #3,48,13,27.083333333333332,13,26.1
+SES-0080,EVT-008,Product Analytics & Event ROI: Breakout Deep Dive #10,80,26,32.5,27,34.1
+SES-0149,EVT-015,Event ROI & Generative AI: Breakout Deep Dive #9,48,12,25.0,13,27.2
+SES-0409,EVT-041,Cloud Security & Kubernetes: Breakout Deep Dive #9,80,15,18.75,17,20.8
+SES-0405,EVT-041,Zero Trust & Executive Leadership: Breakout Deep Dive #5,80,22,27.5,18,22.8
+SES-0512,EVT-052,Recommendation Systems & MLOps: Breakout Deep Dive #2,128,38,29.6875,36,27.9
+SES-0389,EVT-039,Generative AI & Product Analytics: Breakout Deep Dive #9,208,25,12.01923076923077,23,11.0
+SES-0881,EVT-089,Executive Leadership & Cloud Security: Keynote Deep Dive #1,400,22,5.5,22,5.4
+SES-0134,EVT-014,Product Analytics & Executive Leadership: Workshop Deep Dive #4,80,16,20.0,15,18.7
+SES-0489,EVT-049,Zero Trust & Cloud Security: Networking Deep Dive #9,80,17,21.25,22,28.0
+SES-0563,EVT-057,LLM Agents & Predictive Analytics: Breakout Deep Dive #3,48,24,50.0,21,43.1
+SES-0356,EVT-036,Event ROI & Product Analytics: Networking Deep Dive #6,128,16,12.5,26,20.3
+SES-0610,EVT-061,Growth Hacking & Event ROI: Breakout Deep Dive #10,208,14,6.730769230769231,21,10.0
+SES-0664,EVT-067,Event ROI & Recommendation Systems: Workshop Deep Dive #4,80,20,25.0,18,22.3
+SES-0724,EVT-073,Recommendation Systems & Growth Hacking: Networking Deep Dive #4,180,37,20.555555555555557,31,17.3
+SES-0410,EVT-041,Recommendation Systems & Predictive Analytics: Panel Deep Dive #10,80,14,17.5,16,20.2
+SES-0453,EVT-046,Kubernetes & Cloud Security: Networking Deep Dive #3,80,24,30.0,17,21.1
+SES-0383,EVT-039,MLOps & Predictive Analytics: Workshop Deep Dive #3,180,17,9.444444444444445,25,13.8
+SES-0611,EVT-062,Recommendation Systems & LLM Agents: Keynote Deep Dive #1,260,23,8.846153846153847,25,9.6
+SES-0173,EVT-018,Computer Vision & LLM Agents: Workshop Deep Dive #3,250,12,4.8,21,8.4
+SES-0476,EVT-048,Product Analytics & Executive Leadership: Panel Deep Dive #6,48,14,29.166666666666668,14,28.2
+SES-0418,EVT-042,Kubernetes & Serverless: Panel Deep Dive #8,208,28,13.461538461538462,28,13.6
+SES-0444,EVT-045,LLM Agents & Recommendation Systems: Workshop Deep Dive #4,80,25,31.25,24,30.6
+SES-0848,EVT-085,Recommendation Systems & Data Mesh: Workshop Deep Dive #8,180,14,7.777777777777778,15,8.6
+SES-0091,EVT-010,Zero Trust & Cloud Security: Keynote Deep Dive #1,260,31,11.923076923076923,20,7.6
+SES-0882,EVT-089,Zero Trust & Executive Leadership: Workshop Deep Dive #2,288,25,8.680555555555555,25,8.6
+SES-0182,EVT-019,Recommendation Systems & Event ROI: Workshop Deep Dive #2,80,22,27.5,18,23.1
+SES-0496,EVT-050,Serverless & Cloud Security: Workshop Deep Dive #6,80,19,23.75,17,21.7
+SES-0841,EVT-085,Generative AI & Product Analytics: Keynote Deep Dive #1,400,25,6.25,22,5.4
+SES-0070,EVT-007,Recommendation Systems & Event ROI: Workshop Deep Dive #10,288,36,12.5,41,14.4
+SES-0132,EVT-014,Growth Hacking & Product Analytics: Panel Deep Dive #2,80,20,25.0,20,24.9
+SES-0833,EVT-084,MLOps & Kubernetes: Breakout Deep Dive #3,128,33,25.78125,31,24.4
+SES-0789,EVT-079,Cloud Security & Executive Leadership: Breakout Deep Dive #9,80,9,11.25,22,27.8
+SES-0136,EVT-014,Serverless & Kubernetes: Breakout Deep Dive #6,80,16,20.0,15,19.1
+SES-0165,EVT-017,Cloud Security & Executive Leadership: Workshop Deep Dive #5,288,17,5.902777777777778,17,5.8
+SES-0029,EVT-003,Event ROI & Executive Leadership: Panel Deep Dive #9,80,29,36.25,26,32.5
+SES-0867,EVT-087,Zero Trust & Executive Leadership: Panel Deep Dive #7,80,17,21.25,16,20.3
+SES-0194,EVT-020,Generative AI & Executive Leadership: Workshop Deep Dive #4,80,12,15.0,17,20.8
+SES-0317,EVT-032,Data Mesh & MLOps: Panel Deep Dive #7,80,32,40.0,31,39.3
+SES-0602,EVT-061,Product Analytics & Executive Leadership: Breakout Deep Dive #2,208,40,19.23076923076923,34,16.3
+SES-0170,EVT-017,Predictive Analytics & Data Mesh: Workshop Deep Dive #10,250,4,1.6,17,6.9
+SES-0616,EVT-062,Cloud Security & MLOps: Workshop Deep Dive #6,128,23,17.96875,23,18.3
+SES-0141,EVT-015,Cloud Security & Executive Leadership: Keynote Deep Dive #1,97,27,27.835051546391753,26,26.4
+SES-0174,EVT-018,Executive Leadership & Zero Trust: Breakout Deep Dive #4,250,28,11.2,27,10.9
+SES-0007,EVT-001,Serverless & Kubernetes: Workshop Deep Dive #7,128,21,16.40625,29,22.8
+SES-0606,EVT-061,LLM Agents & Generative AI: Breakout Deep Dive #6,208,16,7.6923076923076925,20,9.8
+SES-0406,EVT-041,Recommendation Systems & Product Analytics: Networking Deep Dive #6,80,12,15.0,19,24.2
+SES-0074,EVT-008,Product Analytics & Generative AI: Workshop Deep Dive #4,80,16,20.0,24,29.6
+SES-0643,EVT-065,Product Analytics & Growth Hacking: Breakout Deep Dive #3,128,8,6.25,17,13.1
+SES-0399,EVT-040,Computer Vision & LLM Agents: Panel Deep Dive #9,48,22,45.833333333333336,25,51.4
+SES-0479,EVT-048,Data Mesh & MLOps: Panel Deep Dive #9,48,4,8.333333333333334,9,17.9
+SES-0146,EVT-015,Recommendation Systems & Data Mesh: Networking Deep Dive #6,48,20,41.666666666666664,18,37.7
+SES-0235,EVT-024,Product Analytics & Growth Hacking: Panel Deep Dive #5,80,10,12.5,17,21.3
+SES-0221,EVT-023,Recommendation Systems & Product Analytics: Keynote Deep Dive #1,80,13,16.25,15,18.3
+SES-0381,EVT-039,Data Mesh & MLOps: Keynote Deep Dive #1,180,19,10.555555555555555,26,14.7
+SES-0447,EVT-045,Executive Leadership & Cloud Security: Panel Deep Dive #7,80,23,28.75,21,26.8
+SES-0133,EVT-014,Event ROI & Growth Hacking: Breakout Deep Dive #3,80,6,7.5,14,17.8
+SES-0537,EVT-054,Generative AI & Predictive Analytics: Panel Deep Dive #7,128,19,14.84375,21,16.5
+SES-0333,EVT-034,Kubernetes & Serverless: Workshop Deep Dive #3,180,13,7.222222222222222,20,10.9
+SES-0186,EVT-019,LLM Agents & Generative AI: Breakout Deep Dive #6,80,32,40.0,28,34.9
+SES-0042,EVT-005,Executive Leadership & Product Analytics: Networking Deep Dive #2,180,17,9.444444444444445,25,13.9
+SES-0753,EVT-076,Product Analytics & Recommendation Systems: Workshop Deep Dive #3,48,26,54.166666666666664,24,49.0
+SES-0109,EVT-011,Kubernetes & MLOps: Panel Deep Dive #9,250,19,7.6,30,11.9
+SES-0443,EVT-045,Generative AI & Event ROI: Panel Deep Dive #3,80,20,25.0,21,25.7
+SES-0057,EVT-006,LLM Agents & Generative AI: Panel Deep Dive #7,128,31,24.21875,27,21.4
+SES-0751,EVT-076,Recommendation Systems & Growth Hacking: Keynote Deep Dive #1,80,37,46.25,30,37.1
+SES-0889,EVT-089,Kubernetes & Cloud Security: Workshop Deep Dive #9,180,28,15.555555555555555,23,13.0
+SES-0523,EVT-053,MLOps & Cloud Security: Breakout Deep Dive #3,80,14,17.5,17,21.4
+SES-0025,EVT-003,Serverless & Kubernetes: Networking Deep Dive #5,80,35,43.75,31,38.7
+SES-0361,EVT-037,Serverless & MLOps: Keynote Deep Dive #1,180,24,13.333333333333334,24,13.2
+SES-0719,EVT-072,Predictive Analytics & Recommendation Systems: Workshop Deep Dive #9,128,28,21.875,32,25.2
+SES-0458,EVT-046,Event ROI & Product Analytics: Breakout Deep Dive #8,80,25,31.25,15,19.2
+SES-0052,EVT-006,Recommendation Systems & LLM Agents: Workshop Deep Dive #2,128,63,49.21875,42,33.2
+SES-0812,EVT-082,Predictive Analytics & LLM Agents: Networking Deep Dive #2,180,18,10.0,21,11.9
+SES-0864,EVT-087,Computer Vision & LLM Agents: Networking Deep Dive #4,80,17,21.25,16,19.8
+SES-0851,EVT-086,Generative AI & Event ROI: Keynote Deep Dive #1,400,17,4.25,28,7.1
+SES-0265,EVT-027,MLOps & Cloud Security: Breakout Deep Dive #5,80,33,41.25,32,39.8
+SES-0460,EVT-046,Kubernetes & Serverless: Breakout Deep Dive #10,80,10,12.5,15,18.4
+SES-0642,EVT-065,Event ROI & Growth Hacking: Breakout Deep Dive #2,128,19,14.84375,17,12.9
+SES-0632,EVT-064,Predictive Analytics & LLM Agents: Networking Deep Dive #2,80,26,32.5,25,30.7
+SES-0362,EVT-037,Cloud Security & MLOps: Breakout Deep Dive #2,180,19,10.555555555555555,17,9.2
+SES-0019,EVT-002,Growth Hacking & Event ROI: Breakout Deep Dive #9,128,24,18.75,22,17.2
+SES-0672,EVT-068,Serverless & Kubernetes: Breakout Deep Dive #2,48,38,79.16666666666667,38,78.3
+SES-0604,EVT-061,Event ROI & Recommendation Systems: Panel Deep Dive #4,208,21,10.096153846153847,24,11.3
+SES-0596,EVT-060,Product Analytics & Generative AI: Networking Deep Dive #6,80,11,13.75,13,16.2
+SES-0084,EVT-009,Recommendation Systems & Predictive Analytics: Breakout Deep Dive #4,180,24,13.333333333333334,18,10.1
+SES-0062,EVT-007,Event ROI & Product Analytics: Workshop Deep Dive #2,180,25,13.88888888888889,26,14.4
+SES-0273,EVT-028,Serverless & Kubernetes: Networking Deep Dive #3,128,53,41.40625,44,34.2
+SES-0286,EVT-029,Product Analytics & Recommendation Systems: Panel Deep Dive #6,128,17,13.28125,21,16.5
+SES-0369,EVT-037,Zero Trust & Executive Leadership: Workshop Deep Dive #9,180,16,8.88888888888889,15,8.5
+SES-0546,EVT-055,Recommendation Systems & Predictive Analytics: Workshop Deep Dive #6,48,28,58.333333333333336,27,55.9
+SES-0013,EVT-002,Serverless & MLOps: Breakout Deep Dive #3,128,53,41.40625,24,19.1
+SES-0183,EVT-019,Event ROI & Product Analytics: Panel Deep Dive #3,80,7,8.75,13,15.9
+SES-0395,EVT-040,MLOps & Predictive Analytics: Networking Deep Dive #5,48,23,47.916666666666664,20,41.6
+SES-0903,EVT-091,Product Analytics & Growth Hacking: Breakout Deep Dive #3,48,15,31.25,14,28.7
+SES-0224,EVT-023,Recommendation Systems & Data Mesh: Breakout Deep Dive #4,80,7,8.75,15,18.2
+SES-0532,EVT-054,Cloud Security & Executive Leadership: Workshop Deep Dive #2,128,30,23.4375,23,17.8
+SES-0701,EVT-071,Cloud Security & Zero Trust: Keynote Deep Dive #1,97,27,27.835051546391753,23,23.2
+SES-0820,EVT-082,Serverless & Kubernetes: Networking Deep Dive #10,180,13,7.222222222222222,20,10.9
+SES-0657,EVT-066,Predictive Analytics & LLM Agents: Breakout Deep Dive #7,80,34,42.5,33,41.7
+SES-0542,EVT-055,Event ROI & Executive Leadership: Breakout Deep Dive #2,48,18,37.5,18,36.6
+SES-0565,EVT-057,MLOps & Serverless: Workshop Deep Dive #5,48,28,58.333333333333336,22,45.9
+SES-0177,EVT-018,Recommendation Systems & Computer Vision: Workshop Deep Dive #7,250,25,10.0,31,12.5
+SES-0792,EVT-080,Data Mesh & Predictive Analytics: Networking Deep Dive #2,80,26,32.5,29,36.3
+SES-0467,EVT-047,Product Analytics & Event ROI: Breakout Deep Dive #7,48,18,37.5,20,41.4
+SES-0868,EVT-087,Event ROI & Product Analytics: Panel Deep Dive #8,80,22,27.5,19,23.3
+SES-0164,EVT-017,Data Mesh & Recommendation Systems: Panel Deep Dive #4,288,10,3.4722222222222223,16,5.7
+SES-0249,EVT-025,Zero Trust & Executive Leadership: Networking Deep Dive #9,80,17,21.25,19,23.8
+SES-0599,EVT-060,Data Mesh & Predictive Analytics: Workshop Deep Dive #9,180,11,6.111111111111111,17,9.5
+SES-0832,EVT-084,Cloud Security & Serverless: Breakout Deep Dive #2,128,48,37.5,50,38.8
+SES-0075,EVT-008,LLM Agents & Recommendation Systems: Networking Deep Dive #5,80,34,42.5,37,46.5
+SES-0114,EVT-012,Cloud Security & Executive Leadership: Breakout Deep Dive #4,250,24,9.6,18,7.2
+SES-0529,EVT-053,MLOps & Cloud Security: Workshop Deep Dive #9,80,37,46.25,31,39.1
+SES-0517,EVT-052,Event ROI & Recommendation Systems: Networking Deep Dive #7,128,21,16.40625,23,17.8
+SES-0105,EVT-011,Zero Trust & Executive Leadership: Breakout Deep Dive #5,120,19,15.833333333333334,19,15.6
+SES-0115,EVT-012,Recommendation Systems & Event ROI: Breakout Deep Dive #5,250,31,12.4,27,10.9
+SES-0810,EVT-081,LLM Agents & Generative AI: Workshop Deep Dive #10,208,20,9.615384615384615,27,13.1
+SES-0093,EVT-010,Executive Leadership & Zero Trust: Networking Deep Dive #3,128,10,7.8125,15,11.5
+SES-0524,EVT-053,Recommendation Systems & Predictive Analytics: Breakout Deep Dive #4,80,13,16.25,15,18.5
+SES-0090,EVT-009,LLM Agents & Predictive Analytics: Breakout Deep Dive #10,180,23,12.777777777777779,20,11.3
+SES-0337,EVT-034,Recommendation Systems & Product Analytics: Networking Deep Dive #7,120,30,25.0,26,21.5
+SES-0929,EVT-093,Event ROI & Product Analytics: Workshop Deep Dive #9,288,22,7.638888888888889,16,5.4
+SES-0865,EVT-087,Serverless & Kubernetes: Networking Deep Dive #5,80,20,25.0,14,18.1
+SES-0876,EVT-088,Zero Trust & Cloud Security: Networking Deep Dive #6,80,41,51.25,36,44.9
+SES-0562,EVT-057,Computer Vision & Predictive Analytics: Panel Deep Dive #2,48,16,33.333333333333336,17,35.4
+SES-0797,EVT-080,Predictive Analytics & Data Mesh: Workshop Deep Dive #7,80,20,25.0,24,30.0
+SES-0095,EVT-010,Data Mesh & Recommendation Systems: Workshop Deep Dive #5,128,27,21.09375,37,28.7
+SES-0012,EVT-002,Kubernetes & Cloud Security: Breakout Deep Dive #2,128,24,18.75,25,19.5
+SES-0525,EVT-053,Executive Leadership & Cloud Security: Panel Deep Dive #5,80,20,25.0,20,24.7
+SES-0044,EVT-005,Recommendation Systems & MLOps: Networking Deep Dive #4,180,26,14.444444444444445,26,14.7
+SES-0043,EVT-005,Event ROI & Generative AI: Workshop Deep Dive #3,180,25,13.88888888888889,26,14.3
+SES-0330,EVT-033,Recommendation Systems & Generative AI: Breakout Deep Dive #10,128,17,13.28125,20,15.8
+SES-0168,EVT-017,Computer Vision & Predictive Analytics: Workshop Deep Dive #8,250,43,17.2,45,17.9
+SES-0824,EVT-083,Predictive Analytics & Data Mesh: Panel Deep Dive #4,48,22,45.833333333333336,25,51.5
+SES-0556,EVT-056,Cloud Security & Serverless: Breakout Deep Dive #6,128,11,8.59375,20,15.3
+SES-0894,EVT-090,Cloud Security & Executive Leadership: Workshop Deep Dive #4,80,29,36.25,24,30.4
+SES-0101,EVT-011,Predictive Analytics & Generative AI: Keynote Deep Dive #1,120,18,15.0,15,12.9
+SES-0179,EVT-018,MLOps & Predictive Analytics: Breakout Deep Dive #9,250,22,8.8,18,7.1
+SES-0612,EVT-062,LLM Agents & Generative AI: Panel Deep Dive #2,128,25,19.53125,24,18.5
+SES-0829,EVT-083,Kubernetes & Cloud Security: Workshop Deep Dive #9,48,57,100.0,45,93.3
+SES-0622,EVT-063,Cloud Security & Executive Leadership: Panel Deep Dive #2,80,15,18.75,15,19.1
+SES-0178,EVT-018,Kubernetes & Serverless: Workshop Deep Dive #8,250,14,5.6,23,9.2
+SES-0617,EVT-062,MLOps & Data Mesh: Breakout Deep Dive #7,128,22,17.1875,22,17.1
+SES-0637,EVT-064,Growth Hacking & Product Analytics: Panel Deep Dive #7,80,18,22.5,22,27.8
+SES-0752,EVT-076,Product Analytics & Event ROI: Workshop Deep Dive #2,48,25,52.083333333333336,28,57.3
+SES-0651,EVT-066,Executive Leadership & Product Analytics: Keynote Deep Dive #1,162,19,11.728395061728396,18,11.3
+SES-0384,EVT-039,Predictive Analytics & Generative AI: Workshop Deep Dive #4,180,22,12.222222222222221,22,12.2
+SES-0258,EVT-026,Zero Trust & Executive Leadership: Breakout Deep Dive #8,48,19,39.583333333333336,18,36.6
+SES-0462,EVT-047,Computer Vision & Generative AI: Breakout Deep Dive #2,48,13,27.083333333333332,14,30.0
+SES-0336,EVT-034,Cloud Security & Zero Trust: Workshop Deep Dive #6,180,31,17.22222222222222,26,14.2
+SES-0570,EVT-057,Computer Vision & LLM Agents: Breakout Deep Dive #10,48,14,29.166666666666668,17,34.8
+SES-0016,EVT-002,MLOps & Serverless: Workshop Deep Dive #6,128,20,15.625,25,19.5
+SES-0004,EVT-001,Recommendation Systems & Event ROI: Workshop Deep Dive #4,128,49,38.28125,36,27.8
+SES-0433,EVT-044,Predictive Analytics & Computer Vision: Networking Deep Dive #3,48,11,22.916666666666668,16,34.3
+SES-0257,EVT-026,Recommendation Systems & MLOps: Breakout Deep Dive #7,48,31,64.58333333333333,30,63.4
+SES-0930,EVT-093,Generative AI & Computer Vision: Breakout Deep Dive #10,288,19,6.597222222222222,21,7.2
+SES-0553,EVT-056,Product Analytics & Growth Hacking: Networking Deep Dive #3,128,18,14.0625,19,14.8
+SES-0436,EVT-044,Serverless & Cloud Security: Breakout Deep Dive #6,48,28,58.333333333333336,29,59.9
+SES-0394,EVT-040,Cloud Security & MLOps: Networking Deep Dive #4,48,18,37.5,18,38.5
+SES-0223,EVT-023,Recommendation Systems & Event ROI: Panel Deep Dive #3,80,27,33.75,20,24.9
+SES-0180,EVT-018,Executive Leadership & Cloud Security: Networking Deep Dive #10,250,30,12.0,28,11.4
+SES-0478,EVT-048,MLOps & Serverless: Breakout Deep Dive #8,48,10,20.833333333333332,9,19.2
+SES-0736,EVT-074,Cloud Security & MLOps: Panel Deep Dive #6,288,15,5.208333333333333,22,7.7
+SES-0325,EVT-033,MLOps & Serverless: Breakout Deep Dive #5,128,16,12.5,18,14.3
+SES-0549,EVT-055,Cloud Security & Zero Trust: Panel Deep Dive #9,48,22,45.833333333333336,20,42.2
+SES-0010,EVT-001,Event ROI & Growth Hacking: Workshop Deep Dive #10,128,38,29.6875,33,26.1
+SES-0250,EVT-025,Recommendation Systems & Growth Hacking: Breakout Deep Dive #10,80,17,21.25,18,22.8
+SES-0023,EVT-003,Cloud Security & Zero Trust: Workshop Deep Dive #3,80,49,61.25,38,46.9
+SES-0357,EVT-036,Generative AI & Predictive Analytics: Workshop Deep Dive #7,128,17,13.28125,19,15.2
+SES-0222,EVT-023,Growth Hacking & Recommendation Systems: Workshop Deep Dive #2,80,11,13.75,18,22.0
+SES-0679,EVT-068,Product Analytics & Recommendation Systems: Workshop Deep Dive #9,48,32,66.66666666666667,27,55.7
+SES-0811,EVT-082,Generative AI & LLM Agents: Keynote Deep Dive #1,180,39,21.666666666666668,35,19.2
+SES-0924,EVT-093,Generative AI & Computer Vision: Networking Deep Dive #4,288,17,5.902777777777778,19,6.5
+SES-0547,EVT-055,Kubernetes & Serverless: Panel Deep Dive #7,48,37,77.08333333333333,32,67.5
+SES-0341,EVT-035,Cloud Security & Kubernetes: Keynote Deep Dive #1,180,28,15.555555555555555,30,16.4
+SES-0442,EVT-045,Generative AI & Event ROI: Breakout Deep Dive #2,80,10,12.5,18,21.9
+SES-0787,EVT-079,Serverless & MLOps: Networking Deep Dive #7,80,25,31.25,31,38.2
+SES-0538,EVT-054,Kubernetes & Cloud Security: Breakout Deep Dive #8,128,29,22.65625,25,19.4
+SES-0204,EVT-021,Recommendation Systems & Generative AI: Networking Deep Dive #4,250,19,7.6,18,7.1
+SES-0238,EVT-024,Serverless & MLOps: Networking Deep Dive #8,80,10,12.5,15,18.5
+SES-0094,EVT-010,MLOps & Kubernetes: Networking Deep Dive #4,128,24,18.75,21,16.4
+SES-0511,EVT-052,Recommendation Systems & MLOps: Keynote Deep Dive #1,180,24,13.333333333333334,25,13.7
+SES-0869,EVT-087,Product Analytics & Executive Leadership: Breakout Deep Dive #9,80,24,30.0,18,22.1
+SES-0588,EVT-059,LLM Agents & Computer Vision: Panel Deep Dive #8,128,25,19.53125,22,17.4
+SES-0285,EVT-029,Cloud Security & Executive Leadership: Workshop Deep Dive #5,128,30,23.4375,37,29.1
+SES-0185,EVT-019,Generative AI & Event ROI: Breakout Deep Dive #5,80,8,10.0,10,13.0
+SES-0761,EVT-077,Predictive Analytics & Computer Vision: Keynote Deep Dive #1,162,17,10.493827160493828,20,12.3
+SES-0445,EVT-045,Kubernetes & Serverless: Breakout Deep Dive #5,80,24,30.0,21,26.6
+SES-0506,EVT-051,MLOps & Data Mesh: Breakout Deep Dive #6,128,21,16.40625,18,13.7
+SES-0154,EVT-016,Kubernetes & Serverless: Breakout Deep Dive #4,80,10,12.5,16,20.0
+SES-0076,EVT-008,Kubernetes & MLOps: Networking Deep Dive #6,80,37,46.25,34,43.1
+SES-0461,EVT-047,Computer Vision & Predictive Analytics: Keynote Deep Dive #1,97,8,8.24742268041237,9,9.1
+SES-0697,EVT-070,Growth Hacking & Event ROI: Breakout Deep Dive #7,208,28,13.461538461538462,29,13.9
+SES-0569,EVT-057,Product Analytics & Executive Leadership: Panel Deep Dive #9,48,18,37.5,17,35.9
+SES-0278,EVT-028,Executive Leadership & Event ROI: Workshop Deep Dive #8,120,16,13.333333333333334,20,17.0
+SES-0069,EVT-007,Cloud Security & Zero Trust: Panel Deep Dive #9,288,32,11.11111111111111,45,15.5
+SES-0457,EVT-046,Event ROI & Recommendation Systems: Breakout Deep Dive #7,80,20,25.0,16,19.8
+SES-0593,EVT-060,Executive Leadership & Cloud Security: Panel Deep Dive #3,80,15,18.75,15,19.0
+SES-0189,EVT-019,Zero Trust & Executive Leadership: Workshop Deep Dive #9,80,18,22.5,18,22.2
+SES-0272,EVT-028,Serverless & MLOps: Panel Deep Dive #2,128,13,10.15625,21,16.5
+SES-0703,EVT-071,Executive Leadership & Zero Trust: Networking Deep Dive #3,48,15,31.25,17,35.4
+SES-0718,EVT-072,MLOps & Serverless: Breakout Deep Dive #8,128,8,6.25,18,14.1
+SES-0237,EVT-024,Generative AI & Recommendation Systems: Panel Deep Dive #7,80,32,40.0,27,34.2
+SES-0089,EVT-009,Event ROI & Generative AI: Networking Deep Dive #9,180,13,7.222222222222222,17,9.6
+SES-0801,EVT-081,Predictive Analytics & Data Mesh: Keynote Deep Dive #1,250,33,13.2,19,7.5
+SES-0118,EVT-012,MLOps & Kubernetes: Panel Deep Dive #8,250,11,4.4,16,6.4
+SES-0126,EVT-013,Predictive Analytics & LLM Agents: Breakout Deep Dive #6,128,15,11.71875,15,12.1
+SES-0774,EVT-078,Zero Trust & Executive Leadership: Workshop Deep Dive #4,208,23,11.057692307692308,23,11.2
+SES-0290,EVT-029,Recommendation Systems & MLOps: Breakout Deep Dive #10,128,22,17.1875,20,15.9
+SES-0239,EVT-024,Recommendation Systems & Predictive Analytics: Workshop Deep Dive #9,80,18,22.5,19,23.9
+SES-0001,EVT-001,Computer Vision & LLM Agents: Keynote Deep Dive #1,260,20,7.6923076923076925,24,9.2
+SES-0931,EVT-094,Generative AI & Executive Leadership: Keynote Deep Dive #1,162,23,14.197530864197532,18,11.2
+SES-0494,EVT-050,Generative AI & Executive Leadership: Panel Deep Dive #4,80,15,18.75,16,19.9
+SES-0821,EVT-083,Kubernetes & Cloud Security: Keynote Deep Dive #1,80,35,43.75,34,43.0
+SES-0396,EVT-040,Zero Trust & Executive Leadership: Networking Deep Dive #6,48,17,35.416666666666664,17,35.6
+SES-0550,EVT-055,Recommendation Systems & Growth Hacking: Networking Deep Dive #10,48,33,68.75,26,54.0
+SES-0127,EVT-013,MLOps & Kubernetes: Breakout Deep Dive #7,128,19,14.84375,20,15.7
+SES-0279,EVT-028,Computer Vision & Generative AI: Breakout Deep Dive #9,120,22,18.333333333333332,21,17.5
+SES-0853,EVT-086,Executive Leadership & Event ROI: Breakout Deep Dive #3,288,24,8.333333333333334,22,7.7
+SES-0117,EVT-012,Generative AI & Predictive Analytics: Panel Deep Dive #7,250,30,12.0,31,12.5
+SES-0484,EVT-049,Product Analytics & Growth Hacking: Networking Deep Dive #4,80,18,22.5,23,28.2
+SES-0229,EVT-023,Cloud Security & MLOps: Networking Deep Dive #9,80,24,30.0,20,25.2
+SES-0652,EVT-066,Event ROI & Product Analytics: Panel Deep Dive #2,80,10,12.5,17,20.7
+SES-0696,EVT-070,Cloud Security & Zero Trust: Workshop Deep Dive #6,208,14,6.730769230769231,18,8.6
+SES-0058,EVT-006,Cloud Security & MLOps: Breakout Deep Dive #8,128,27,21.09375,23,18.3
+SES-0544,EVT-055,Growth Hacking & Event ROI: Breakout Deep Dive #4,48,9,18.75,16,33.5
+SES-0275,EVT-028,MLOps & Data Mesh: Breakout Deep Dive #5,128,16,12.5,24,18.4
+SES-0319,EVT-032,Product Analytics & Recommendation Systems: Panel Deep Dive #9,80,25,31.25,28,34.4
+SES-0932,EVT-094,Executive Leadership & Generative AI: Networking Deep Dive #2,80,20,25.0,19,24.2
+SES-0145,EVT-015,Kubernetes & MLOps: Workshop Deep Dive #5,48,14,29.166666666666668,16,32.7
+SES-0665,EVT-067,Generative AI & Executive Leadership: Panel Deep Dive #5,80,13,16.25,14,17.5
+SES-0892,EVT-090,Zero Trust & Executive Leadership: Breakout Deep Dive #2,80,25,31.25,22,27.8
+SES-0857,EVT-086,MLOps & Data Mesh: Workshop Deep Dive #7,250,20,8.0,22,8.7
+SES-0673,EVT-068,Serverless & Cloud Security: Breakout Deep Dive #3,48,10,20.833333333333332,15,31.6
+SES-0370,EVT-037,Growth Hacking & Event ROI: Networking Deep Dive #10,180,20,11.11111111111111,20,10.9
+SES-0269,EVT-027,Generative AI & Event ROI: Networking Deep Dive #9,180,20,11.11111111111111,19,10.5
+SES-0740,EVT-074,Product Analytics & Generative AI: Workshop Deep Dive #10,288,25,8.680555555555555,18,6.3
+SES-0308,EVT-031,Recommendation Systems & Data Mesh: Workshop Deep Dive #8,208,17,8.173076923076923,18,8.5
+SES-0434,EVT-044,Event ROI & Product Analytics: Networking Deep Dive #4,48,21,43.75,20,41.3
+SES-0311,EVT-032,Product Analytics & Event ROI: Keynote Deep Dive #1,162,20,12.345679012345679,23,14.2
+SES-0355,EVT-036,Product Analytics & Event ROI: Breakout Deep Dive #5,128,33,25.78125,25,19.6
+SES-0047,EVT-005,Product Analytics & Executive Leadership: Breakout Deep Dive #7,180,31,17.22222222222222,30,16.7
+SES-0350,EVT-035,Recommendation Systems & MLOps: Breakout Deep Dive #10,180,28,15.555555555555555,26,14.3
+SES-0372,EVT-038,Zero Trust & Cloud Security: Breakout Deep Dive #2,48,11,22.916666666666668,18,37.4
+SES-0490,EVT-049,Recommendation Systems & Event ROI: Workshop Deep Dive #10,80,20,25.0,25,31.4
+SES-0605,EVT-061,Executive Leadership & Event ROI: Workshop Deep Dive #5,208,5,2.4038461538461537,16,7.7
+SES-0262,EVT-027,MLOps & Serverless: Workshop Deep Dive #2,80,10,12.5,17,21.0
+SES-0196,EVT-020,MLOps & Serverless: Workshop Deep Dive #6,80,22,27.5,16,20.5
+SES-0940,EVT-094,Cloud Security & MLOps: Panel Deep Dive #10,80,32,40.0,29,36.8
+SES-0788,EVT-079,Data Mesh & Predictive Analytics: Workshop Deep Dive #8,80,34,42.5,30,38.0
+SES-0108,EVT-011,LLM Agents & Computer Vision: Workshop Deep Dive #8,250,12,4.8,21,8.5
+SES-0916,EVT-092,MLOps & Serverless: Workshop Deep Dive #6,48,9,18.75,11,23.7
+SES-0060,EVT-006,Zero Trust & Executive Leadership: Breakout Deep Dive #10,128,33,25.78125,25,19.3
+SES-0699,EVT-070,LLM Agents & Recommendation Systems: Panel Deep Dive #9,208,15,7.211538461538462,15,7.1
+SES-0264,EVT-027,LLM Agents & Recommendation Systems: Workshop Deep Dive #4,80,31,38.75,34,42.0
+SES-0454,EVT-046,Kubernetes & Cloud Security: Breakout Deep Dive #4,80,26,32.5,25,31.0
+SES-0636,EVT-064,Executive Leadership & Cloud Security: Workshop Deep Dive #6,80,22,27.5,24,30.4
+SES-0305,EVT-031,Generative AI & Executive Leadership: Breakout Deep Dive #5,208,24,11.538461538461538,15,7.0
+SES-0342,EVT-035,MLOps & Serverless: Breakout Deep Dive #2,180,19,10.555555555555555,23,12.7
+SES-0908,EVT-091,Recommendation Systems & MLOps: Breakout Deep Dive #8,48,13,27.083333333333332,12,25.0
+SES-0150,EVT-015,Computer Vision & Recommendation Systems: Workshop Deep Dive #10,48,14,29.166666666666668,16,34.1
+SES-0125,EVT-013,Event ROI & Executive Leadership: Panel Deep Dive #5,128,13,10.15625,15,12.0
+SES-0745,EVT-075,Cloud Security & MLOps: Breakout Deep Dive #5,48,35,72.91666666666667,35,72.9
+SES-0051,EVT-006,Predictive Analytics & Computer Vision: Keynote Deep Dive #1,260,33,12.692307692307692,29,11.1
+SES-0354,EVT-036,Cloud Security & Executive Leadership: Workshop Deep Dive #4,128,21,16.40625,23,17.7
+SES-0883,EVT-089,Zero Trust & Cloud Security: Workshop Deep Dive #3,288,18,6.25,22,7.8
+SES-0143,EVT-015,Zero Trust & Executive Leadership: Workshop Deep Dive #3,48,15,31.25,15,31.9
+SES-0481,EVT-049,Cloud Security & Zero Trust: Keynote Deep Dive #1,162,21,12.962962962962964,20,12.6
+SES-0400,EVT-040,Cloud Security & Serverless: Networking Deep Dive #10,48,23,47.916666666666664,24,50.3
+SES-0591,EVT-060,Executive Leadership & Zero Trust: Keynote Deep Dive #1,80,17,21.25,16,20.5
+SES-0321,EVT-033,Executive Leadership & Event ROI: Keynote Deep Dive #1,260,10,3.8461538461538463,14,5.5
+SES-0020,EVT-002,Executive Leadership & Product Analytics: Panel Deep Dive #10,128,44,34.375,27,21.4
+SES-0766,EVT-077,Growth Hacking & Recommendation Systems: Breakout Deep Dive #6,80,18,22.5,21,25.8
+SES-0749,EVT-075,Executive Leadership & Generative AI: Breakout Deep Dive #9,48,41,85.41666666666667,42,88.2
+SES-0765,EVT-077,Executive Leadership & Cloud Security: Workshop Deep Dive #5,80,19,23.75,22,28.0
+SES-0408,EVT-041,Generative AI & Computer Vision: Workshop Deep Dive #8,80,32,40.0,30,37.5
+SES-0896,EVT-090,Executive Leadership & Product Analytics: Panel Deep Dive #6,80,18,22.5,23,28.9
+SES-0039,EVT-004,Generative AI & LLM Agents: Networking Deep Dive #9,128,39,30.46875,40,31.3
+SES-0176,EVT-018,Executive Leadership & Event ROI: Breakout Deep Dive #6,250,41,16.4,37,14.6
+SES-0246,EVT-025,LLM Agents & Generative AI: Panel Deep Dive #6,80,22,27.5,21,26.5
+SES-0784,EVT-079,Recommendation Systems & Product Analytics: Breakout Deep Dive #4,80,30,37.5,28,35.3
+SES-0655,EVT-066,Growth Hacking & Event ROI: Breakout Deep Dive #5,80,32,40.0,25,31.6
+SES-0715,EVT-072,Event ROI & Product Analytics: Workshop Deep Dive #5,128,13,10.15625,25,19.8
+SES-0808,EVT-081,Growth Hacking & Event ROI: Panel Deep Dive #8,208,40,19.23076923076923,39,18.7
+SES-0155,EVT-016,Data Mesh & MLOps: Networking Deep Dive #5,80,13,16.25,16,19.8
+SES-0288,EVT-029,LLM Agents & Predictive Analytics: Panel Deep Dive #8,128,15,11.71875,19,14.5
+SES-0559,EVT-056,Recommendation Systems & Growth Hacking: Workshop Deep Dive #9,128,37,28.90625,39,30.6
+SES-0018,EVT-002,Zero Trust & Executive Leadership: Workshop Deep Dive #8,128,35,27.34375,23,18.1
+SES-0128,EVT-013,Recommendation Systems & Predictive Analytics: Breakout Deep Dive #8,128,10,7.8125,12,9.5
+SES-0323,EVT-033,Event ROI & Product Analytics: Panel Deep Dive #3,128,18,14.0625,20,15.3
+SES-0256,EVT-026,Cloud Security & Kubernetes: Networking Deep Dive #6,48,20,41.666666666666664,22,44.8
+SES-0879,EVT-088,LLM Agents & Computer Vision: Breakout Deep Dive #9,80,13,16.25,19,23.3
+SES-0906,EVT-091,Recommendation Systems & Predictive Analytics: Workshop Deep Dive #6,48,16,33.333333333333336,16,34.3
+SES-0191,EVT-020,MLOps & Predictive Analytics: Keynote Deep Dive #1,80,11,13.75,15,18.4
+SES-0116,EVT-012,Executive Leadership & Product Analytics: Panel Deep Dive #6,250,14,5.6,16,6.6
+SES-0890,EVT-089,Recommendation Systems & MLOps: Networking Deep Dive #10,180,25,13.88888888888889,22,12.3
+SES-0181,EVT-019,Growth Hacking & Product Analytics: Keynote Deep Dive #1,162,23,14.197530864197532,27,16.5
+SES-0302,EVT-031,Predictive Analytics & Computer Vision: Networking Deep Dive #2,208,6,2.8846153846153846,15,7.2
+SES-0720,EVT-072,Zero Trust & Cloud Security: Networking Deep Dive #10,128,11,8.59375,18,14.4
+SES-0734,EVT-074,Generative AI & Executive Leadership: Breakout Deep Dive #4,288,26,9.027777777777779,34,11.9
+SES-0680,EVT-068,Product Analytics & Executive Leadership: Breakout Deep Dive #10,48,48,100.0,42,88.5
+SES-0711,EVT-072,Recommendation Systems & Growth Hacking: Keynote Deep Dive #1,250,29,11.6,28,11.4
+SES-0625,EVT-063,Cloud Security & Kubernetes: Breakout Deep Dive #5,80,15,18.75,19,23.4
+SES-0528,EVT-053,Computer Vision & Recommendation Systems: Networking Deep Dive #8,80,23,28.75,20,24.4
+SES-0925,EVT-093,Cloud Security & Serverless: Panel Deep Dive #5,288,12,4.166666666666667,18,6.4
+SES-0046,EVT-005,Recommendation Systems & Growth Hacking: Breakout Deep Dive #6,180,34,18.88888888888889,29,15.9
+SES-0854,EVT-086,Product Analytics & Event ROI: Panel Deep Dive #4,288,14,4.861111111111111,19,6.6
+SES-0158,EVT-016,Product Analytics & Generative AI: Panel Deep Dive #8,80,30,37.5,23,28.4
+SES-0706,EVT-071,Growth Hacking & Event ROI: Panel Deep Dive #6,48,12,25.0,16,33.0
+SES-0172,EVT-018,Computer Vision & Predictive Analytics: Panel Deep Dive #2,250,16,6.4,21,8.4
+SES-0017,EVT-002,Predictive Analytics & Data Mesh: Workshop Deep Dive #7,128,38,29.6875,26,20.5
+SES-0522,EVT-053,Serverless & Cloud Security: Workshop Deep Dive #2,80,27,33.75,19,23.4
+SES-0049,EVT-005,Cloud Security & Kubernetes: Networking Deep Dive #9,180,42,23.333333333333332,33,18.1
+SES-0912,EVT-092,Zero Trust & Cloud Security: Networking Deep Dive #2,48,30,62.5,22,46.2
+SES-0793,EVT-080,Data Mesh & Predictive Analytics: Breakout Deep Dive #3,80,47,58.75,34,42.0
+SES-0526,EVT-053,Event ROI & Recommendation Systems: Panel Deep Dive #6,80,27,33.75,27,33.7
+SES-0646,EVT-065,Product Analytics & Event ROI: Networking Deep Dive #6,128,22,17.1875,29,22.5
+SES-0491,EVT-050,Event ROI & Generative AI: Keynote Deep Dive #1,80,15,18.75,15,18.9
+SES-0284,EVT-029,MLOps & Data Mesh: Breakout Deep Dive #4,128,10,7.8125,15,11.5
+SES-0618,EVT-062,Executive Leadership & Cloud Security: Breakout Deep Dive #8,128,26,20.3125,21,16.3
+SES-0226,EVT-023,Recommendation Systems & Event ROI: Networking Deep Dive #6,80,27,33.75,21,26.2
+SES-0027,EVT-003,Executive Leadership & Cloud Security: Breakout Deep Dive #7,80,30,37.5,29,35.8
+SES-0741,EVT-075,Recommendation Systems & Data Mesh: Keynote Deep Dive #1,97,10,10.309278350515465,12,12.5
+SES-0448,EVT-045,Event ROI & Product Analytics: Breakout Deep Dive #8,80,13,16.25,19,24.1
+SES-0893,EVT-090,Cloud Security & Zero Trust: Breakout Deep Dive #3,80,18,22.5,23,28.5
+SES-0365,EVT-037,Event ROI & Executive Leadership: Networking Deep Dive #5,180,23,12.777777777777779,24,13.1
+SES-0230,EVT-023,Data Mesh & Recommendation Systems: Networking Deep Dive #10,80,19,23.75,18,22.5
+SES-0038,EVT-004,Executive Leadership & Generative AI: Breakout Deep Dive #8,128,81,63.28125,68,53.3
+SES-0907,EVT-091,Serverless & Kubernetes: Workshop Deep Dive #7,48,13,27.083333333333332,14,29.6
+SES-0375,EVT-038,Recommendation Systems & Generative AI: Breakout Deep Dive #5,48,23,47.916666666666664,21,43.3
+SES-0480,EVT-048,Executive Leadership & Cloud Security: Workshop Deep Dive #10,48,13,27.083333333333332,14,29.7
+SES-0909,EVT-091,Cloud Security & Zero Trust: Breakout Deep Dive #9,48,7,14.583333333333334,12,24.6
+SES-0856,EVT-086,MLOps & Cloud Security: Breakout Deep Dive #6,288,13,4.513888888888889,20,6.9
+SES-0920,EVT-092,Event ROI & Generative AI: Networking Deep Dive #10,48,7,14.583333333333334,11,23.8
+SES-0195,EVT-020,Computer Vision & Generative AI: Panel Deep Dive #5,80,16,20.0,17,21.7
+SES-0804,EVT-081,Recommendation Systems & Computer Vision: Networking Deep Dive #4,208,26,12.5,28,13.6
+SES-0814,EVT-082,Kubernetes & MLOps: Panel Deep Dive #4,180,40,22.22222222222222,33,18.4
+SES-0514,EVT-052,MLOps & Cloud Security: Breakout Deep Dive #4,128,25,19.53125,22,17.4
+SES-0911,EVT-092,Cloud Security & Zero Trust: Keynote Deep Dive #1,97,9,9.278350515463918,12,12.3
+SES-0785,EVT-079,Product Analytics & Generative AI: Panel Deep Dive #5,80,38,47.5,36,45.0
+SES-0600,EVT-060,Cloud Security & Zero Trust: Panel Deep Dive #10,180,9,5.0,13,7.4
+SES-0910,EVT-091,Product Analytics & Recommendation Systems: Breakout Deep Dive #10,48,40,83.33333333333333,36,75.3
+SES-0163,EVT-017,LLM Agents & Predictive Analytics: Panel Deep Dive #3,288,27,9.375,21,7.2
+SES-0840,EVT-084,Executive Leadership & Cloud Security: Workshop Deep Dive #10,128,30,23.4375,32,24.9
+SES-0153,EVT-016,Cloud Security & MLOps: Networking Deep Dive #3,80,7,8.75,12,14.5
+SES-0641,EVT-065,Event ROI & Recommendation Systems: Keynote Deep Dive #1,180,20,11.11111111111111,16,9.0
+SES-0659,EVT-066,MLOps & Data Mesh: Panel Deep Dive #9,80,11,13.75,19,23.9
+SES-0716,EVT-072,Generative AI & Executive Leadership: Networking Deep Dive #6,128,10,7.8125,18,13.8
+SES-0112,EVT-012,Executive Leadership & Zero Trust: Networking Deep Dive #2,250,15,6.0,18,7.1
+SES-0227,EVT-023,Executive Leadership & Event ROI: Breakout Deep Dive #7,80,24,30.0,23,29.0
+SES-0647,EVT-065,Product Analytics & Executive Leadership: Panel Deep Dive #7,128,17,13.28125,16,12.3
+SES-0104,EVT-011,MLOps & Predictive Analytics: Workshop Deep Dive #4,120,20,16.666666666666668,21,17.5
+SES-0432,EVT-044,Recommendation Systems & LLM Agents: Panel Deep Dive #2,48,49,100.0,35,73.4
+SES-0420,EVT-042,Cloud Security & Executive Leadership: Panel Deep Dive #10,208,32,15.384615384615385,22,10.8
+SES-0607,EVT-061,MLOps & Serverless: Workshop Deep Dive #7,208,27,12.98076923076923,23,11.0
+SES-0120,EVT-012,Cloud Security & Executive Leadership: Panel Deep Dive #10,250,27,10.8,18,7.1
+SES-0054,EVT-006,Cloud Security & Executive Leadership: Workshop Deep Dive #4,128,29,22.65625,26,20.2
+SES-0152,EVT-016,MLOps & Kubernetes: Breakout Deep Dive #2,80,20,25.0,17,21.4
+SES-0404,EVT-041,Predictive Analytics & Data Mesh: Breakout Deep Dive #4,80,12,15.0,14,17.4
+SES-0888,EVT-089,Recommendation Systems & Predictive Analytics: Breakout Deep Dive #8,180,11,6.111111111111111,17,9.3
+SES-0208,EVT-021,Product Analytics & Recommendation Systems: Networking Deep Dive #8,80,30,37.5,30,36.9
+SES-0796,EVT-080,Serverless & MLOps: Breakout Deep Dive #6,80,44,55.0,33,41.8
+SES-0723,EVT-073,Serverless & Kubernetes: Panel Deep Dive #3,180,39,21.666666666666668,33,18.2
+SES-0009,EVT-001,Zero Trust & Cloud Security: Panel Deep Dive #9,128,34,26.5625,28,22.2
+SES-0777,EVT-078,Recommendation Systems & LLM Agents: Panel Deep Dive #7,208,38,18.26923076923077,29,13.9
+SES-0037,EVT-004,Product Analytics & Event ROI: Networking Deep Dive #7,128,33,25.78125,39,30.4
+SES-0463,EVT-047,Recommendation Systems & Predictive Analytics: Networking Deep Dive #3,48,18,37.5,15,30.7
+SES-0254,EVT-026,Product Analytics & Executive Leadership: Breakout Deep Dive #4,48,17,35.416666666666664,17,35.7
+SES-0304,EVT-031,Event ROI & Product Analytics: Networking Deep Dive #4,208,14,6.730769230769231,19,9.1
+SES-0708,EVT-071,Recommendation Systems & Computer Vision: Breakout Deep Dive #8,48,13,27.083333333333332,18,36.7
+SES-0592,EVT-060,Cloud Security & Zero Trust: Breakout Deep Dive #2,80,10,12.5,13,16.6
+SES-0644,EVT-065,Predictive Analytics & Recommendation Systems: Workshop Deep Dive #4,128,23,17.96875,20,15.9
+SES-0885,EVT-089,Zero Trust & Cloud Security: Workshop Deep Dive #5,288,8,2.7777777777777777,12,4.0
+SES-0676,EVT-068,Serverless & Cloud Security: Workshop Deep Dive #6,48,23,47.916666666666664,24,49.5
+SES-0263,EVT-027,Cloud Security & Serverless: Workshop Deep Dive #3,80,18,22.5,22,28.0
+SES-0631,EVT-064,LLM Agents & Predictive Analytics: Keynote Deep Dive #1,162,24,14.814814814814815,23,14.2
+SES-0298,EVT-030,Serverless & Kubernetes: Networking Deep Dive #8,80,31,38.75,28,34.5
+SES-0415,EVT-042,Product Analytics & Event ROI: Networking Deep Dive #5,208,16,7.6923076923076925,21,10.0
+SES-0151,EVT-016,Serverless & Kubernetes: Keynote Deep Dive #1,80,29,36.25,27,33.6
+SES-0747,EVT-075,Executive Leadership & Zero Trust: Breakout Deep Dive #7,48,27,56.25,29,59.9
+SES-0835,EVT-084,Recommendation Systems & Product Analytics: Panel Deep Dive #5,128,23,17.96875,28,21.7
+SES-0561,EVT-057,LLM Agents & Predictive Analytics: Keynote Deep Dive #1,80,7,8.75,14,17.6
+SES-0837,EVT-084,Recommendation Systems & Computer Vision: Panel Deep Dive #7,128,26,20.3125,26,20.3
+SES-0499,EVT-050,Event ROI & Product Analytics: Breakout Deep Dive #9,120,21,17.5,21,17.5
+SES-0148,EVT-015,Event ROI & Product Analytics: Panel Deep Dive #8,48,18,37.5,14,30.2
+SES-0147,EVT-015,Executive Leadership & Cloud Security: Panel Deep Dive #7,48,14,29.166666666666668,17,34.7
+SES-0677,EVT-068,MLOps & Data Mesh: Workshop Deep Dive #7,48,17,35.416666666666664,20,41.3
+SES-0874,EVT-088,Kubernetes & Cloud Security: Workshop Deep Dive #4,80,18,22.5,21,26.1
+SES-0726,EVT-073,Generative AI & Computer Vision: Breakout Deep Dive #6,180,29,16.11111111111111,33,18.6
+SES-0349,EVT-035,Serverless & Kubernetes: Breakout Deep Dive #9,180,41,22.77777777777778,39,21.6
+SES-0474,EVT-048,Zero Trust & Executive Leadership: Networking Deep Dive #4,48,32,66.66666666666667,28,59.3
+SES-0326,EVT-033,Data Mesh & Recommendation Systems: Panel Deep Dive #6,128,17,13.28125,18,14.3
+SES-0187,EVT-019,Serverless & MLOps: Workshop Deep Dive #7,80,13,16.25,15,19.0
+SES-0124,EVT-013,Recommendation Systems & Event ROI: Workshop Deep Dive #4,128,15,11.71875,19,15.0
+SES-0809,EVT-081,Event ROI & Executive Leadership: Workshop Deep Dive #9,208,35,16.826923076923077,30,14.6
+SES-0629,EVT-063,Executive Leadership & Event ROI: Breakout Deep Dive #9,80,10,12.5,17,20.7
+SES-0144,EVT-015,Recommendation Systems & Computer Vision: Workshop Deep Dive #4,48,17,35.416666666666664,17,35.2
+SES-0900,EVT-090,Zero Trust & Executive Leadership: Panel Deep Dive #10,80,26,32.5,25,31.3
+SES-0198,EVT-020,Cloud Security & Zero Trust: Breakout Deep Dive #8,80,20,25.0,18,22.1
+SES-0630,EVT-063,Computer Vision & Generative AI: Panel Deep Dive #10,80,20,25.0,23,29.2
+SES-0280,EVT-028,Serverless & MLOps: Workshop Deep Dive #10,120,22,18.333333333333332,22,18.5
+SES-0294,EVT-030,Executive Leadership & Zero Trust: Workshop Deep Dive #4,80,27,33.75,25,31.0
+SES-0401,EVT-041,Growth Hacking & Event ROI: Keynote Deep Dive #1,120,17,14.166666666666666,18,15.4
+SES-0123,EVT-013,Kubernetes & MLOps: Breakout Deep Dive #3,128,25,19.53125,18,14.3
+SES-0184,EVT-019,Recommendation Systems & Product Analytics: Breakout Deep Dive #4,80,24,30.0,18,22.4
+SES-0203,EVT-021,Recommendation Systems & Data Mesh: Workshop Deep Dive #3,250,6,2.4,18,7.3
+SES-0449,EVT-045,Generative AI & Executive Leadership: Networking Deep Dive #9,80,22,27.5,24,29.4
+SES-0247,EVT-025,Cloud Security & Serverless: Breakout Deep Dive #7,80,28,35.0,22,26.9
+SES-0416,EVT-042,Executive Leadership & Generative AI: Panel Deep Dive #6,208,13,6.25,17,8.3
+SES-0834,EVT-084,Executive Leadership & Cloud Security: Breakout Deep Dive #4,128,17,13.28125,26,20.6
+SES-0130,EVT-013,Growth Hacking & Product Analytics: Breakout Deep Dive #10,128,19,14.84375,18,14.1
+SES-0658,EVT-066,Kubernetes & Cloud Security: Workshop Deep Dive #8,80,46,57.5,37,46.8
+SES-0403,EVT-041,Growth Hacking & Recommendation Systems: Breakout Deep Dive #3,80,18,22.5,18,22.2
+SES-0743,EVT-075,Data Mesh & MLOps: Panel Deep Dive #3,48,35,72.91666666666667,33,67.9
+SES-0934,EVT-094,Serverless & Kubernetes: Breakout Deep Dive #4,80,8,10.0,15,19.3
+SES-0858,EVT-086,Executive Leadership & Cloud Security: Panel Deep Dive #8,250,20,8.0,19,7.7
+SES-0220,EVT-022,Kubernetes & Serverless: Networking Deep Dive #10,48,19,39.583333333333336,17,35.7
+SES-0662,EVT-067,Zero Trust & Cloud Security: Breakout Deep Dive #2,80,15,18.75,16,19.5
+SES-0860,EVT-086,Product Analytics & Generative AI: Networking Deep Dive #10,250,32,12.8,30,12.1
+SES-0713,EVT-072,Recommendation Systems & Growth Hacking: Networking Deep Dive #3,128,19,14.84375,18,14.4
+SES-0863,EVT-087,Predictive Analytics & Recommendation Systems: Workshop Deep Dive #3,80,8,10.0,12,14.5
+SES-0645,EVT-065,Zero Trust & Executive Leadership: Breakout Deep Dive #5,128,17,13.28125,18,14.3
+SES-0791,EVT-080,Predictive Analytics & Data Mesh: Keynote Deep Dive #1,80,6,7.5,16,20.6
+SES-0914,EVT-092,Product Analytics & Event ROI: Workshop Deep Dive #4,48,19,39.583333333333336,18,38.0
+SES-0387,EVT-039,Cloud Security & Zero Trust: Breakout Deep Dive #7,208,16,7.6923076923076925,21,9.9
+SES-0913,EVT-092,Cloud Security & Executive Leadership: Panel Deep Dive #3,48,20,41.666666666666664,21,43.6
+SES-0520,EVT-052,Kubernetes & Cloud Security: Networking Deep Dive #10,128,15,11.71875,20,15.4
+SES-0268,EVT-027,Growth Hacking & Product Analytics: Workshop Deep Dive #8,180,16,8.88888888888889,16,8.7
+SES-0775,EVT-078,Product Analytics & Recommendation Systems: Panel Deep Dive #5,208,27,12.98076923076923,30,14.2
+SES-0452,EVT-046,Serverless & MLOps: Breakout Deep Dive #2,80,11,13.75,12,15.1
+SES-0507,EVT-051,Cloud Security & Zero Trust: Panel Deep Dive #7,80,17,21.25,16,19.6
+SES-0113,EVT-012,Cloud Security & Zero Trust: Networking Deep Dive #3,250,18,7.2,18,7.2
+SES-0722,EVT-073,Kubernetes & MLOps: Breakout Deep Dive #2,180,26,14.444444444444445,28,15.3
+SES-0233,EVT-024,Computer Vision & Predictive Analytics: Workshop Deep Dive #3,80,18,22.5,17,21.5
+SES-0819,EVT-082,Computer Vision & Recommendation Systems: Panel Deep Dive #9,180,21,11.666666666666666,24,13.2
+SES-0628,EVT-063,Growth Hacking & Event ROI: Breakout Deep Dive #8,80,30,37.5,18,22.5
+SES-0702,EVT-071,Cloud Security & Zero Trust: Networking Deep Dive #2,48,24,50.0,20,42.2
+SES-0374,EVT-038,Generative AI & Event ROI: Workshop Deep Dive #4,48,21,43.75,20,40.9
+SES-0922,EVT-093,Executive Leadership & Product Analytics: Panel Deep Dive #2,288,14,4.861111111111111,25,8.7
+SES-0795,EVT-080,Generative AI & Computer Vision: Breakout Deep Dive #5,80,36,45.0,35,43.5
+SES-0234,EVT-024,Executive Leadership & Zero Trust: Networking Deep Dive #4,80,16,20.0,17,21.7
+SES-0744,EVT-075,Recommendation Systems & LLM Agents: Panel Deep Dive #4,48,48,100.0,45,93.5
+SES-0707,EVT-071,Generative AI & Product Analytics: Breakout Deep Dive #7,48,22,45.833333333333336,19,38.6
+SES-0318,EVT-032,Cloud Security & Zero Trust: Networking Deep Dive #8,80,30,37.5,31,38.5
+SES-0669,EVT-067,Executive Leadership & Cloud Security: Networking Deep Dive #9,80,15,18.75,17,21.6
+SES-0411,EVT-042,Generative AI & Predictive Analytics: Keynote Deep Dive #1,250,15,6.0,14,5.7
+SES-0844,EVT-085,Recommendation Systems & Event ROI: Workshop Deep Dive #4,288,24,8.333333333333334,24,8.5
+SES-0359,EVT-036,MLOps & Recommendation Systems: Workshop Deep Dive #9,128,22,17.1875,19,15.2
+SES-0259,EVT-026,Product Analytics & Growth Hacking: Workshop Deep Dive #9,48,32,66.66666666666667,26,53.7
+SES-0648,EVT-065,Recommendation Systems & LLM Agents: Breakout Deep Dive #8,128,17,13.28125,19,15.0
+SES-0653,EVT-066,Executive Leadership & Product Analytics: Workshop Deep Dive #3,80,17,21.25,24,29.6
+SES-0283,EVT-029,Cloud Security & MLOps: Panel Deep Dive #3,128,33,25.78125,32,24.8
+SES-0377,EVT-038,Recommendation Systems & Predictive Analytics: Workshop Deep Dive #7,48,28,58.333333333333336,24,50.6
+SES-0385,EVT-039,Serverless & Kubernetes: Workshop Deep Dive #5,180,32,17.77777777777778,32,18.0
+SES-0225,EVT-023,Cloud Security & Zero Trust: Workshop Deep Dive #5,80,24,30.0,28,35.2
+SES-0895,EVT-090,Event ROI & Recommendation Systems: Breakout Deep Dive #5,80,32,40.0,26,32.7
+SES-0770,EVT-077,Recommendation Systems & MLOps: Breakout Deep Dive #10,80,24,30.0,26,32.4
+SES-0483,EVT-049,Executive Leadership & Zero Trust: Workshop Deep Dive #3,80,44,55.0,29,36.6
+SES-0348,EVT-035,Computer Vision & Generative AI: Workshop Deep Dive #8,180,37,20.555555555555557,24,13.6
+SES-0516,EVT-052,Executive Leadership & Cloud Security: Panel Deep Dive #6,128,20,15.625,20,15.5
+SES-0660,EVT-066,Cloud Security & Zero Trust: Breakout Deep Dive #10,80,13,16.25,20,25.4
+SES-0928,EVT-093,Event ROI & Product Analytics: Breakout Deep Dive #8,288,32,11.11111111111111,23,8.1
+SES-0872,EVT-088,MLOps & Cloud Security: Panel Deep Dive #2,80,22,27.5,31,39.1
+SES-0850,EVT-085,Event ROI & Product Analytics: Workshop Deep Dive #10,180,26,14.444444444444445,22,12.1
+SES-0640,EVT-064,Cloud Security & MLOps: Breakout Deep Dive #10,80,32,40.0,24,30.0
+SES-0805,EVT-081,Serverless & Cloud Security: Breakout Deep Dive #5,208,41,19.71153846153846,41,19.7
+SES-0666,EVT-067,Generative AI & LLM Agents: Breakout Deep Dive #6,80,24,30.0,17,21.8
+SES-0798,EVT-080,Executive Leadership & Zero Trust: Breakout Deep Dive #8,80,30,37.5,27,33.7
+SES-0567,EVT-057,Executive Leadership & Cloud Security: Breakout Deep Dive #7,48,27,56.25,24,50.6
+SES-0899,EVT-090,MLOps & Predictive Analytics: Workshop Deep Dive #9,80,20,25.0,24,30.2
+SES-0598,EVT-060,MLOps & Cloud Security: Breakout Deep Dive #8,180,24,13.333333333333334,26,14.5
+SES-0086,EVT-009,Recommendation Systems & Data Mesh: Breakout Deep Dive #6,180,17,9.444444444444445,16,9.1
+SES-0243,EVT-025,Executive Leadership & Event ROI: Panel Deep Dive #3,80,12,15.0,18,23.0
+SES-0729,EVT-073,Zero Trust & Cloud Security: Networking Deep Dive #9,180,27,15.0,34,18.7
+SES-0160,EVT-016,Cloud Security & MLOps: Workshop Deep Dive #10,80,21,26.25,18,22.9
+SES-0535,EVT-054,Growth Hacking & Product Analytics: Breakout Deep Dive #5,128,11,8.59375,18,14.3
+SES-0036,EVT-004,Executive Leadership & Cloud Security: Breakout Deep Dive #6,128,26,20.3125,28,21.5
+SES-0551,EVT-056,Growth Hacking & Event ROI: Keynote Deep Dive #1,260,25,9.615384615384615,43,16.4
+SES-0171,EVT-018,Computer Vision & LLM Agents: Keynote Deep Dive #1,250,21,8.4,18,7.1
+SES-0675,EVT-068,Predictive Analytics & Computer Vision: Networking Deep Dive #5,48,26,54.166666666666664,21,44.4
+SES-0875,EVT-088,Recommendation Systems & MLOps: Workshop Deep Dive #5,80,18,22.5,18,23.0
+SES-0799,EVT-080,Event ROI & Recommendation Systems: Panel Deep Dive #9,80,27,33.75,28,35.4
+SES-0904,EVT-091,Product Analytics & Event ROI: Workshop Deep Dive #4,48,6,12.5,15,31.3
+SES-0764,EVT-077,Recommendation Systems & MLOps: Breakout Deep Dive #4,80,13,16.25,20,25.3
+SES-0096,EVT-010,Executive Leadership & Zero Trust: Networking Deep Dive #6,128,24,18.75,18,14.0
+SES-0584,EVT-059,Predictive Analytics & Recommendation Systems: Workshop Deep Dive #4,128,15,11.71875,17,13.4
+SES-0241,EVT-025,Executive Leadership & Event ROI: Keynote Deep Dive #1,162,38,23.45679012345679,32,19.6
+SES-0773,EVT-078,Recommendation Systems & Product Analytics: Networking Deep Dive #3,208,43,20.673076923076923,28,13.6
+SES-0595,EVT-060,Growth Hacking & Product Analytics: Breakout Deep Dive #5,80,15,18.75,12,15.0
+SES-0721,EVT-073,MLOps & Kubernetes: Keynote Deep Dive #1,180,25,13.88888888888889,24,13.3
+SES-0471,EVT-048,LLM Agents & Computer Vision: Keynote Deep Dive #1,97,23,23.711340206185568,12,12.3
+SES-0564,EVT-057,Generative AI & Recommendation Systems: Breakout Deep Dive #4,48,27,56.25,20,40.9
+SES-0825,EVT-083,Zero Trust & Cloud Security: Breakout Deep Dive #5,48,18,37.5,31,63.7
+SES-0207,EVT-021,Zero Trust & Executive Leadership: Breakout Deep Dive #7,80,10,12.5,19,23.6
+SES-0393,EVT-040,Product Analytics & Event ROI: Panel Deep Dive #3,48,8,16.666666666666668,17,36.4
+SES-0398,EVT-040,Event ROI & Product Analytics: Networking Deep Dive #8,48,24,50.0,24,50.7
+SES-0918,EVT-092,Cloud Security & Zero Trust: Workshop Deep Dive #8,48,9,18.75,22,44.8
+SES-0218,EVT-022,Event ROI & Executive Leadership: Panel Deep Dive #8,48,13,27.083333333333332,16,33.8
+SES-0005,EVT-001,Product Analytics & Executive Leadership: Panel Deep Dive #5,128,33,25.78125,28,21.8
+SES-0663,EVT-067,Cloud Security & Zero Trust: Breakout Deep Dive #3,80,19,23.75,24,30.0
+SES-0843,EVT-085,Executive Leadership & Generative AI: Workshop Deep Dive #3,288,39,13.541666666666666,31,10.9
+SES-0633,EVT-064,Predictive Analytics & Computer Vision: Breakout Deep Dive #3,80,65,81.25,36,44.4
+SES-0769,EVT-077,MLOps & Serverless: Breakout Deep Dive #9,80,28,35.0,36,44.8
+SES-0557,EVT-056,Recommendation Systems & Data Mesh: Breakout Deep Dive #7,128,17,13.28125,41,32.2
+SES-0756,EVT-076,Zero Trust & Executive Leadership: Breakout Deep Dive #6,48,12,25.0,18,37.3
+SES-0714,EVT-072,Executive Leadership & Cloud Security: Workshop Deep Dive #4,128,30,23.4375,36,27.8
+SES-0099,EVT-010,LLM Agents & Recommendation Systems: Panel Deep Dive #9,128,20,15.625,16,12.4
+SES-0758,EVT-076,Executive Leadership & Event ROI: Workshop Deep Dive #8,48,10,20.833333333333332,25,52.3
+SES-0594,EVT-060,Cloud Security & Zero Trust: Panel Deep Dive #4,80,18,22.5,27,33.6
+SES-0407,EVT-041,Product Analytics & Executive Leadership: Networking Deep Dive #7,80,17,21.25,17,21.5
+SES-0513,EVT-052,Data Mesh & Recommendation Systems: Networking Deep Dive #3,128,9,7.03125,25,19.4
+SES-0048,EVT-005,Recommendation Systems & Computer Vision: Breakout Deep Dive #8,180,43,23.88888888888889,36,19.8
+SES-0033,EVT-004,Predictive Analytics & Data Mesh: Networking Deep Dive #3,128,47,36.71875,35,27.5
+SES-0201,EVT-021,Data Mesh & Recommendation Systems: Keynote Deep Dive #1,250,20,8.0,26,10.4
+SES-0135,EVT-014,Recommendation Systems & Generative AI: Panel Deep Dive #5,80,21,26.25,24,30.1
+SES-0028,EVT-003,Event ROI & Growth Hacking: Workshop Deep Dive #8,80,36,45.0,26,32.8
+SES-0827,EVT-083,Product Analytics & Generative AI: Networking Deep Dive #7,48,34,70.83333333333333,27,56.7
+SES-0231,EVT-024,Generative AI & Recommendation Systems: Keynote Deep Dive #1,162,14,8.641975308641975,18,11.0
+SES-0500,EVT-050,Product Analytics & Executive Leadership: Workshop Deep Dive #10,120,35,29.166666666666668,32,27.0
+SES-0803,EVT-081,Data Mesh & MLOps: Networking Deep Dive #3,208,29,13.942307692307692,36,17.3
+SES-0379,EVT-038,Product Analytics & Growth Hacking: Breakout Deep Dive #9,48,26,54.166666666666664,35,73.3
+SES-0289,EVT-029,Cloud Security & Kubernetes: Workshop Deep Dive #9,128,3,2.34375,20,15.7
+SES-0419,EVT-042,MLOps & Data Mesh: Breakout Deep Dive #9,208,28,13.461538461538462,27,13.0
+SES-0705,EVT-071,Executive Leadership & Cloud Security: Workshop Deep Dive #5,48,29,60.416666666666664,20,40.9
+SES-0392,EVT-040,Product Analytics & Growth Hacking: Breakout Deep Dive #2,48,26,54.166666666666664,16,34.2
+SES-0613,EVT-062,Generative AI & Computer Vision: Workshop Deep Dive #3,128,28,21.875,45,34.8
+SES-0509,EVT-051,Product Analytics & Executive Leadership: Networking Deep Dive #9,80,17,21.25,18,22.0
+SES-0139,EVT-014,Event ROI & Recommendation Systems: Panel Deep Dive #9,80,20,25.0,13,16.0
+SES-0063,EVT-007,Event ROI & Generative AI: Panel Deep Dive #3,180,31,17.22222222222222,30,16.8
+SES-0482,EVT-049,Cloud Security & Zero Trust: Workshop Deep Dive #2,80,26,32.5,24,29.9
+SES-0668,EVT-067,Data Mesh & Predictive Analytics: Networking Deep Dive #8,80,24,30.0,17,21.6
+SES-0129,EVT-013,Executive Leadership & Cloud Security: Breakout Deep Dive #9,128,16,12.5,16,12.7
+SES-0917,EVT-092,MLOps & Predictive Analytics: Breakout Deep Dive #7,48,21,43.75,26,54.4
+SES-0531,EVT-054,Zero Trust & Cloud Security: Keynote Deep Dive #1,260,19,7.3076923076923075,22,8.5
+SES-0065,EVT-007,Event ROI & Executive Leadership: Workshop Deep Dive #5,180,31,17.22222222222222,26,14.7
+SES-0015,EVT-002,Generative AI & Predictive Analytics: Panel Deep Dive #5,128,60,46.875,36,28.2
+SES-0157,EVT-016,Product Analytics & Event ROI: Breakout Deep Dive #7,80,11,13.75,19,23.7
+SES-0041,EVT-005,Generative AI & Event ROI: Keynote Deep Dive #1,180,20,11.11111111111111,20,11.3
+SES-0503,EVT-051,Product Analytics & Event ROI: Workshop Deep Dive #3,128,15,11.71875,20,15.8
+SES-0380,EVT-038,Executive Leadership & Product Analytics: Workshop Deep Dive #10,48,14,29.166666666666668,22,45.1
+SES-0188,EVT-019,Data Mesh & MLOps: Workshop Deep Dive #8,80,12,15.0,13,15.7
+SES-0794,EVT-080,Generative AI & Executive Leadership: Breakout Deep Dive #4,80,21,26.25,31,38.5
+SES-0217,EVT-022,Recommendation Systems & Event ROI: Workshop Deep Dive #7,48,18,37.5,20,41.4
+SES-0822,EVT-083,Kubernetes & Serverless: Panel Deep Dive #2,48,21,43.75,29,59.7
+SES-0053,EVT-006,Generative AI & Recommendation Systems: Workshop Deep Dive #3,128,34,26.5625,28,22.0
+SES-0338,EVT-034,Product Analytics & Executive Leadership: Breakout Deep Dive #8,120,26,21.666666666666668,18,14.8
+SES-0779,EVT-078,MLOps & Data Mesh: Breakout Deep Dive #9,208,16,7.6923076923076925,24,11.3
+SES-0750,EVT-075,Recommendation Systems & Predictive Analytics: Breakout Deep Dive #10,48,17,35.416666666666664,35,73.0
+SES-0755,EVT-076,MLOps & Predictive Analytics: Breakout Deep Dive #5,48,28,58.333333333333336,20,41.1
+SES-0296,EVT-030,Executive Leadership & Generative AI: Networking Deep Dive #6,80,16,20.0,24,29.5
+SES-0732,EVT-074,Zero Trust & Executive Leadership: Breakout Deep Dive #2,288,40,13.88888888888889,24,8.5
+SES-0252,EVT-026,Generative AI & Event ROI: Panel Deep Dive #2,48,15,31.25,20,41.2
+SES-0757,EVT-076,Growth Hacking & Recommendation Systems: Workshop Deep Dive #7,48,15,31.25,24,49.4
+SES-0472,EVT-048,Predictive Analytics & LLM Agents: Workshop Deep Dive #2,48,8,16.666666666666668,11,23.3
+SES-0466,EVT-047,Product Analytics & Growth Hacking: Breakout Deep Dive #6,48,13,27.083333333333332,10,21.6
+SES-0937,EVT-094,Event ROI & Recommendation Systems: Breakout Deep Dive #7,80,25,31.25,18,23.1
+SES-0846,EVT-085,Predictive Analytics & Computer Vision: Networking Deep Dive #6,288,36,12.5,49,16.9
+SES-0270,EVT-027,Generative AI & LLM Agents: Workshop Deep Dive #10,180,29,16.11111111111111,31,17.1
+SES-0202,EVT-021,Predictive Analytics & Recommendation Systems: Workshop Deep Dive #2,250,22,8.8,19,7.7
+SES-0162,EVT-017,Computer Vision & Predictive Analytics: Workshop Deep Dive #2,288,18,6.25,19,6.7
+SES-0566,EVT-057,MLOps & Recommendation Systems: Workshop Deep Dive #6,48,11,22.916666666666668,20,41.5
+SES-0760,EVT-076,Cloud Security & MLOps: Networking Deep Dive #10,48,18,37.5,19,39.9
+SES-0402,EVT-041,Growth Hacking & Event ROI: Networking Deep Dive #2,80,17,21.25,19,24.1
+SES-0733,EVT-074,Zero Trust & Cloud Security: Breakout Deep Dive #3,288,19,6.597222222222222,23,7.9
+SES-0487,EVT-049,Serverless & Cloud Security: Breakout Deep Dive #7,80,25,31.25,25,31.8
+SES-0852,EVT-086,Event ROI & Generative AI: Workshop Deep Dive #2,288,19,6.597222222222222,22,7.5
+SES-0802,EVT-081,Data Mesh & Recommendation Systems: Workshop Deep Dive #2,208,23,11.057692307692308,30,14.4
+SES-0106,EVT-011,Product Analytics & Recommendation Systems: Workshop Deep Dive #6,120,14,11.666666666666666,18,15.4
+SES-0586,EVT-059,Product Analytics & Event ROI: Breakout Deep Dive #6,128,13,10.15625,19,14.9
+SES-0390,EVT-039,Recommendation Systems & Generative AI: Workshop Deep Dive #10,208,26,12.5,21,10.0
+SES-0002,EVT-001,Predictive Analytics & LLM Agents: Breakout Deep Dive #2,128,66,51.5625,60,47.1
+SES-0880,EVT-088,MLOps & Serverless: Networking Deep Dive #10,80,15,18.75,23,29.0
+SES-0582,EVT-059,MLOps & Predictive Analytics: Breakout Deep Dive #2,128,30,23.4375,16,12.3
+SES-0081,EVT-009,Kubernetes & MLOps: Keynote Deep Dive #1,180,36,20.0,19,10.7
+SES-0206,EVT-021,MLOps & Data Mesh: Panel Deep Dive #6,250,20,8.0,15,6.0
+SES-0035,EVT-004,Data Mesh & Recommendation Systems: Breakout Deep Dive #5,128,49,38.28125,30,23.5
+SES-0806,EVT-081,Data Mesh & MLOps: Workshop Deep Dive #6,208,17,8.173076923076923,36,17.1
+SES-0519,EVT-052,Generative AI & Computer Vision: Workshop Deep Dive #9,128,22,17.1875,27,21.0
+SES-0438,EVT-044,Executive Leadership & Cloud Security: Breakout Deep Dive #8,48,33,68.75,18,36.6
+SES-0465,EVT-047,Executive Leadership & Zero Trust: Breakout Deep Dive #5,48,27,56.25,19,39.1
+SES-0367,EVT-037,MLOps & Serverless: Workshop Deep Dive #7,180,14,7.777777777777778,19,10.8
+SES-0092,EVT-010,Zero Trust & Executive Leadership: Panel Deep Dive #2,128,19,14.84375,19,14.9
+SES-0340,EVT-034,Serverless & MLOps: Networking Deep Dive #10,120,24,20.0,22,18.3
+SES-0585,EVT-059,Executive Leadership & Cloud Security: Workshop Deep Dive #5,128,15,11.71875,17,13.0
+SES-0346,EVT-035,Recommendation Systems & Growth Hacking: Panel Deep Dive #6,180,18,10.0,19,10.8
+SES-0807,EVT-081,Cloud Security & Zero Trust: Panel Deep Dive #7,208,14,6.730769230769231,26,12.7
+SES-0242,EVT-025,Executive Leadership & Product Analytics: Panel Deep Dive #2,80,39,48.75,30,37.9
+SES-0014,EVT-002,Executive Leadership & Product Analytics: Breakout Deep Dive #4,128,60,46.875,24,18.8
+SES-0316,EVT-032,Cloud Security & Kubernetes: Breakout Deep Dive #6,80,24,30.0,25,31.1
+SES-0621,EVT-063,Executive Leadership & Cloud Security: Keynote Deep Dive #1,162,29,17.901234567901234,27,16.5
+SES-0388,EVT-039,Event ROI & Growth Hacking: Breakout Deep Dive #8,208,15,7.211538461538462,20,9.6
+SES-0274,EVT-028,Serverless & Kubernetes: Networking Deep Dive #4,128,21,16.40625,23,18.1
+SES-0167,EVT-017,Event ROI & Product Analytics: Breakout Deep Dive #7,250,26,10.4,17,6.8
+SES-0871,EVT-088,MLOps & Kubernetes: Keynote Deep Dive #1,162,31,19.135802469135804,37,22.6
+SES-0933,EVT-094,Executive Leadership & Event ROI: Breakout Deep Dive #3,80,31,38.75,18,22.8
+SES-0667,EVT-067,MLOps & Kubernetes: Networking Deep Dive #7,80,17,21.25,17,20.7
+SES-0849,EVT-085,Zero Trust & Cloud Security: Breakout Deep Dive #9,180,15,8.333333333333334,16,9.1
+SES-0495,EVT-050,LLM Agents & Predictive Analytics: Networking Deep Dive #5,80,15,18.75,19,23.3
+SES-0921,EVT-093,Event ROI & Executive Leadership: Keynote Deep Dive #1,400,37,9.25,34,8.5
+SES-0515,EVT-052,Data Mesh & Recommendation Systems: Panel Deep Dive #5,128,35,27.34375,37,29.1
+SES-0862,EVT-087,Predictive Analytics & Recommendation Systems: Breakout Deep Dive #2,80,11,13.75,15,18.7
+SES-0244,EVT-025,Event ROI & Recommendation Systems: Workshop Deep Dive #4,80,23,28.75,22,27.0
+SES-0587,EVT-059,Generative AI & Executive Leadership: Workshop Deep Dive #7,128,12,9.375,19,14.6
+SES-0583,EVT-059,Predictive Analytics & MLOps: Networking Deep Dive #3,128,30,23.4375,19,15.2
+SES-0717,EVT-072,Generative AI & Predictive Analytics: Workshop Deep Dive #7,128,16,12.5,20,15.9
+SES-0190,EVT-019,Growth Hacking & Recommendation Systems: Breakout Deep Dive #10,80,14,17.5,15,19.0
+SES-0813,EVT-082,Generative AI & Computer Vision: Breakout Deep Dive #3,180,49,27.22222222222222,19,10.8
+SES-0730,EVT-073,Event ROI & Product Analytics: Breakout Deep Dive #10,180,20,11.11111111111111,22,12.5
+SES-0486,EVT-049,Computer Vision & Predictive Analytics: Networking Deep Dive #6,80,32,40.0,27,33.9
+SES-0712,EVT-072,Product Analytics & Growth Hacking: Networking Deep Dive #2,128,20,15.625,23,17.9
+SES-0521,EVT-053,Cloud Security & Serverless: Keynote Deep Dive #1,80,15,18.75,16,20.2
+SES-0059,EVT-006,Predictive Analytics & Recommendation Systems: Workshop Deep Dive #9,128,37,28.90625,23,18.2
+SES-0485,EVT-049,Event ROI & Generative AI: Panel Deep Dive #5,80,21,26.25,25,31.3
+SES-0581,EVT-059,MLOps & Data Mesh: Keynote Deep Dive #1,260,7,2.6923076923076925,19,7.3
+SES-0887,EVT-089,Executive Leadership & Product Analytics: Panel Deep Dive #7,180,20,11.11111111111111,18,10.2
+SES-0778,EVT-078,Serverless & Kubernetes: Workshop Deep Dive #8,208,28,13.461538461538462,28,13.4
+SES-0253,EVT-026,Product Analytics & Event ROI: Networking Deep Dive #3,48,11,22.916666666666668,21,42.8
+SES-0022,EVT-003,Zero Trust & Executive Leadership: Workshop Deep Dive #2,80,28,35.0,35,44.3
+SES-0314,EVT-032,Event ROI & Generative AI: Breakout Deep Dive #4,80,37,46.25,35,43.2
+SES-0470,EVT-047,Data Mesh & Recommendation Systems: Workshop Deep Dive #10,48,22,45.833333333333336,21,43.7
+SES-0161,EVT-017,Recommendation Systems & LLM Agents: Keynote Deep Dive #1,585,21,3.58974358974359,42,7.1
+SES-0277,EVT-028,Product Analytics & Event ROI: Workshop Deep Dive #7,120,22,18.333333333333332,21,17.6
+SES-0192,EVT-020,Data Mesh & MLOps: Breakout Deep Dive #2,80,31,38.75,26,33.0
+SES-0386,EVT-039,MLOps & Predictive Analytics: Breakout Deep Dive #6,180,57,31.666666666666668,30,16.9
+SES-0836,EVT-084,Generative AI & Product Analytics: Panel Deep Dive #6,128,30,23.4375,35,27.0
+SES-0414,EVT-042,Cloud Security & Zero Trust: Panel Deep Dive #4,208,22,10.576923076923077,18,8.6
+SES-0502,EVT-051,Event ROI & Recommendation Systems: Panel Deep Dive #2,128,19,14.84375,18,13.8
+SES-0344,EVT-035,MLOps & Recommendation Systems: Breakout Deep Dive #4,180,15,8.333333333333334,19,10.4
+SES-0800,EVT-080,Executive Leadership & Product Analytics: Networking Deep Dive #10,80,30,37.5,28,35.2
+SES-0309,EVT-031,Cloud Security & Executive Leadership: Breakout Deep Dive #9,208,15,7.211538461538462,15,7.3
+SES-0692,EVT-070,Product Analytics & Event ROI: Workshop Deep Dive #2,208,9,4.326923076923077,20,9.4
+SES-0131,EVT-014,Event ROI & Growth Hacking: Keynote Deep Dive #1,162,17,10.493827160493828,13,8.2
+SES-0694,EVT-070,Cloud Security & MLOps: Breakout Deep Dive #4,208,24,11.538461538461538,19,9.2
+SES-0902,EVT-091,Product Analytics & Growth Hacking: Workshop Deep Dive #2,48,21,43.75,16,34.3
+SES-0100,EVT-010,Serverless & Kubernetes: Breakout Deep Dive #10,128,33,25.78125,19,14.7
+SES-0373,EVT-038,Zero Trust & Executive Leadership: Breakout Deep Dive #3,48,24,50.0,19,39.4
+SES-0088,EVT-009,Event ROI & Recommendation Systems: Networking Deep Dive #8,180,29,16.11111111111111,32,17.5
+SES-0469,EVT-047,Serverless & MLOps: Breakout Deep Dive #9,48,17,35.416666666666664,13,27.5
+SES-0331,EVT-034,Cloud Security & Serverless: Keynote Deep Dive #1,180,12,6.666666666666667,25,13.9
+SES-0215,EVT-022,Recommendation Systems & Data Mesh: Workshop Deep Dive #5,48,23,47.916666666666664,26,53.5
+SES-0477,EVT-048,Generative AI & Recommendation Systems: Workshop Deep Dive #7,48,20,41.666666666666664,15,31.8
+SES-0122,EVT-013,MLOps & Serverless: Networking Deep Dive #2,128,7,5.46875,22,17.0
+SES-0635,EVT-064,Recommendation Systems & Data Mesh: Panel Deep Dive #5,80,8,10.0,20,24.4
+SES-0021,EVT-003,Executive Leadership & Cloud Security: Keynote Deep Dive #1,162,32,19.753086419753085,22,13.5
+SES-0731,EVT-074,Cloud Security & Zero Trust: Keynote Deep Dive #1,400,17,4.25,21,5.2
+SES-0072,EVT-008,Event ROI & Recommendation Systems: Panel Deep Dive #2,80,30,37.5,31,38.7
+SES-0107,EVT-011,Product Analytics & Executive Leadership: Workshop Deep Dive #7,250,12,4.8,20,8.2
+SES-0271,EVT-028,MLOps & Serverless: Keynote Deep Dive #1,180,15,8.333333333333334,21,11.9
+SES-0891,EVT-090,Cloud Security & Zero Trust: Keynote Deep Dive #1,80,5,6.25,20,25.6
+SES-0446,EVT-045,Recommendation Systems & Data Mesh: Panel Deep Dive #6,80,16,20.0,15,18.6
+SES-0103,EVT-011,Predictive Analytics & Recommendation Systems: Workshop Deep Dive #3,120,27,22.5,21,17.3

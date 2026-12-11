@@ -1,0 +1,22 @@
+timestamp,task_type,entity_id,model_used,temperature,word_count,rubric_score,output_path,status
+2026-12-11T07:19:02,event_description,EVT-001,local-grounded-synthesizer,0.4,404,5.0,C:\Users\yoges\OneDrive\Desktop\EVENT MANAGEMENT\output\event_descriptions\EVT-001.md,SUCCESS
+2026-12-11T07:19:03,personalized_agenda,ATT-00001_EVT-001,local-grounded-synthesizer,0.3,325,5.0,C:\Users\yoges\OneDrive\Desktop\EVENT MANAGEMENT\output\personalized_agendas\ATT-00001_EVT-001.md,SUCCESS
+2026-12-11T07:19:03,speaker_bio,SPK-001,local-grounded-synthesizer,0.3,98,5.0,C:\Users\yoges\OneDrive\Desktop\EVENT MANAGEMENT\output\speaker_bios\SPK-001.md,SUCCESS
+2026-12-11T07:19:03,networking_intro,MTC-SAMPLE-001,local-grounded-synthesizer,0.3,62,4.6,C:\Users\yoges\OneDrive\Desktop\EVENT MANAGEMENT\output\networking_intros\MTC-SAMPLE-001.md,SUCCESS
+2026-12-11T07:19:03,feedback_summary,EVT-001,local-grounded-synthesizer,0.3,275,5.0,C:\Users\yoges\OneDrive\Desktop\EVENT MANAGEMENT\output\feedback_summaries\EVT-001.md,SUCCESS
+2026-12-11T07:19:03,thank_you_email,ATT-00001_EVT-001,local-grounded-synthesizer,0.4,160,5.0,C:\Users\yoges\OneDrive\Desktop\EVENT MANAGEMENT\output\thank_you\ATT-00001_EVT-001.md,SUCCESS
+2026-12-11T07:19:03,post_event_narrative,EVT-001,local-grounded-synthesizer,0.3,493,5.0,C:\Users\yoges\OneDrive\Desktop\EVENT MANAGEMENT\output\analytics_narratives\EVT-001.pdf,SUCCESS
+2026-12-11T07:22:41,event_description,EVT-001,local-grounded-synthesizer,0.4,402,5.0,C:\Users\yoges\OneDrive\Desktop\EVENT MANAGEMENT\output\event_descriptions\EVT-001.md,SUCCESS
+2026-12-11T07:22:42,personalized_agenda,ATT-00001_EVT-001,local-grounded-synthesizer,0.3,324,5.0,C:\Users\yoges\OneDrive\Desktop\EVENT MANAGEMENT\output\personalized_agendas\ATT-00001_EVT-001.md,SUCCESS
+2026-12-11T07:22:42,speaker_bio,SPK-001,local-grounded-synthesizer,0.3,96,5.0,C:\Users\yoges\OneDrive\Desktop\EVENT MANAGEMENT\output\speaker_bios\SPK-001.md,SUCCESS
+2026-12-11T07:22:42,networking_intro,MTC-SAMPLE-001,local-grounded-synthesizer,0.3,62,4.6,C:\Users\yoges\OneDrive\Desktop\EVENT MANAGEMENT\output\networking_intros\MTC-SAMPLE-001.md,SUCCESS
+2026-12-11T07:22:42,feedback_summary,EVT-001,local-grounded-synthesizer,0.3,305,5.0,C:\Users\yoges\OneDrive\Desktop\EVENT MANAGEMENT\output\feedback_summaries\EVT-001.md,SUCCESS
+2026-12-11T07:22:42,thank_you_email,ATT-00001_EVT-001,local-grounded-synthesizer,0.4,160,5.0,C:\Users\yoges\OneDrive\Desktop\EVENT MANAGEMENT\output\thank_you\ATT-00001_EVT-001.md,SUCCESS
+2026-12-11T07:22:43,post_event_narrative,EVT-001,local-grounded-synthesizer,0.3,493,5.0,C:\Users\yoges\OneDrive\Desktop\EVENT MANAGEMENT\output\analytics_narratives\EVT-001.pdf,SUCCESS
+2026-12-11T07:24:33,whatif_explanation,Cloud Conference 2025 #09,local-grounded-synthesizer,0.3,44,4.8,in-memory,SUCCESS
+2026-12-11T07:41:29,whatif_explanation,AI Conference 2025 #01,local-grounded-synthesizer,0.3,40,4.8,in-memory,SUCCESS
+2026-12-11T07:44:09,whatif_explanation,AI Conference 2025 #01,local-grounded-synthesizer,0.3,40,4.8,in-memory,SUCCESS
+2026-12-11T07:47:08,whatif_explanation,Cloud Conference 2025 #09,local-grounded-synthesizer,0.3,44,4.8,in-memory,SUCCESS
+2026-12-11T07:54:26,personalized_agenda,ATT-10007_EVT-001,local-grounded-synthesizer,0.3,327,5.0,C:\Users\yoges\OneDrive\Desktop\EVENT MANAGEMENT\output\personalized_agendas\ATT-10007_EVT-001.md,SUCCESS
+2026-12-11T08:00:34,whatif_explanation,AI Conference 2025 #01,local-grounded-synthesizer,0.3,40,4.8,in-memory,SUCCESS
+2026-12-11T08:01:03,personalized_agenda,ATT-10008_EVT-001,local-grounded-synthesizer,0.3,327,5.0,C:\Users\yoges\OneDrive\Desktop\EVENT MANAGEMENT\output\personalized_agendas\ATT-10008_EVT-001.md,SUCCESS
